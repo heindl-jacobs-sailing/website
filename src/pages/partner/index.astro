@@ -72,59 +72,61 @@ const base = import.meta.env.BASE_URL;
 
   <section class="crew-section">
     <div class="section-header center">
-      <span class="pre-title">UNSERE PARTNER-PAKETE</span>
-      <h2>DYNAMISCHE MARKENPLATZIERUNG<br />&amp; EXKLUSIVES NETWORKING</h2>
+      <span class="pre-title">PARTNERSCHAFT</span>
+      <h2>VIER STUFEN AN BORD</h2>
     </div>
 
     <div class="tier-grid">
       <div class="tier-card">
-        <span class="pre-title">TIER 03</span>
-        <h3>SUPPORTER CREW</h3>
-        <p>
-          Perfekt für kleine Unternehmen und leidenschaftliche Förderer, die Teil unserer
-          olympischen Reise sein möchten.
-        </p>
+        <span class="pre-title">STUFE 1</span>
+        <h3>AUSRÜSTUNG</h3>
+        <p class="tier-price">500–1.000 €</p>
+        <p>z. B. Trapeze und Falle oder ein Ruder</p>
         <ul class="tier-list">
-          <li>✔ Logopräsenz auf unserer Website</li>
-          <li>✔ Erwähnung im Team-Newsletter</li>
-          <li>✔ Jährliches Supporter-Meet &amp; Greet</li>
-          <li>✔ Social Media Shoutout (Instagram)</li>
+          <li>✔ Ihr Name auf unserer Website und in den News</li>
+          <li>✔ Persönliche Updates von der Regattabahn</li>
         </ul>
-        <a href={`${base}kontakt/`} class="btn-outline">Paket anfragen</a>
+        <a href={`${base}kontakt/`} class="btn-outline">Stufe anfragen</a>
       </div>
 
       <div class="tier-card">
-        <span class="pre-title">TIER 02</span>
-        <h3>PERFORMANCE PARTNER</h3>
-        <p>
-          Sichtbare Dynamik. Sichern Sie sich prominente Werbeflächen auf unserem High-Tech-Material
-          und Team-Bekleidung.
-        </p>
-        <p class="tier-includes">Alles aus Tier 03, plus:</p>
+        <span class="pre-title">STUFE 2</span>
+        <h3>EIN SEGEL</h3>
+        <p class="tier-price">1.500–3.400 €</p>
+        <p>Fock, Gennaker oder Großsegel</p>
         <ul class="tier-list">
-          <li>✔ Logo auf dem Großsegel (Mitte)</li>
-          <li>✔ Logo auf der Team-Bekleidung</li>
-          <li>✔ Networking-Events</li>
-          <li>✔ Freie Nutzung von Team-Bildmaterial</li>
+          <li>✔ Alles aus Stufe 1</li>
+          <li>✔ Ein Tag mit uns auf dem Wasser</li>
+          <li>✔ Fotos mit Nutzungsrechten</li>
         </ul>
-        <a href={`${base}kontakt/`} class="btn-outline">Performance Partner werden</a>
+        <a href={`${base}kontakt/`} class="btn-outline">Stufe anfragen</a>
+      </div>
+
+      <div class="tier-card">
+        <span class="pre-title">STUFE 3</span>
+        <h3>SEGELSATZ ODER MAST</h3>
+        <p class="tier-price">ab 7.400 €</p>
+        <p>Ein kompletter Satz oder ein Carbon-Mast</p>
+        <ul class="tier-list">
+          <li>✔ Ihr Logo auf dem Großsegel oder Rumpf</li>
+          <li>✔ Zwei gemeinsame Termine im Jahr</li>
+          <li>✔ Posts zu unserer Partnerschaft</li>
+        </ul>
+        <a href={`${base}kontakt/`} class="btn-outline">Stufe anfragen</a>
       </div>
 
       <div class="tier-card highlight-card">
-        <span class="pre-title">TIER 01</span>
-        <h3>OLYMPIC PARTNER</h3>
-        <p>
-          Maximale Präsenz und Exklusivität. Begleiten Sie uns als Hauptsponsor auf dem Weg zu den
-          Olympischen Spielen.
-        </p>
-        <p class="tier-includes">Alles aus Tier 02, plus:</p>
+        <span class="pre-title">STUFE 4</span>
+        <h3>DAS BOOT</h3>
+        <p class="tier-price">ab 24.000 €</p>
+        <p>Neuer Rumpf mit Wings für EM und WM</p>
         <ul class="tier-list">
-          <li>✔ Großes Logo im Großsegel / Gennaker</li>
-          <li>✔ Exklusiver Segeltag auf dem Wasser</li>
-          <li>✔ Motivations-Vorträge in Ihrer Firma</li>
-          <li>✔ Erwähnung in offiziellen Pressemitteilungen</li>
+          <li>✔ Ihr Logo auf Gennaker und Großsegel</li>
+          <li>✔ Ihr Logo auf unserer Teamkleidung</li>
+          <li>✔ Bis zu vier Termine im Jahr</li>
+          <li>✔ Exklusivität in Ihrer Branche</li>
         </ul>
-        <a href={`${base}kontakt/`} class="btn-main">Exklusiv anfragen</a>
+        <a href={`${base}kontakt/`} class="btn-main">Stufe anfragen</a>
       </div>
     </div>
 
@@ -192,9 +194,9 @@ const base = import.meta.env.BASE_URL;
 
   .tier-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-    max-width: 1100px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    max-width: 1240px;
     margin: 0 auto;
   }
   .tier-card {
@@ -206,9 +208,17 @@ const base = import.meta.env.BASE_URL;
     flex-direction: column;
   }
   .tier-card.highlight-card { border: 2px solid var(--neon-volt); }
-  .tier-card h3 { font-size: 1.6rem; margin: 10px 0 16px; }
+  .tier-card h3 { font-size: 1.4rem; margin: 10px 0 12px; }
+  .tier-card .tier-price {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 1.7rem;
+    line-height: 1.1;
+    color: var(--neon-volt);
+    margin-bottom: 10px;
+  }
+  .tier-card a { text-align: center; padding-left: 20px; padding-right: 20px; }
   .tier-card p { color: var(--text-gray); }
-  .tier-includes { font-weight: 700; color: var(--text-white) !important; margin-top: 16px; }
   .tier-list { list-style: none; padding: 0; margin: 16px 0 30px; color: var(--text-gray); }
   .tier-list li { margin-bottom: 10px; }
   .tier-card a { margin-top: auto; }
@@ -220,7 +230,10 @@ const base = import.meta.env.BASE_URL;
   }
   .private-supporter p { color: var(--text-gray); margin-bottom: 24px; }
 
-  @media (max-width: 1024px) {
+  @media (max-width: 1100px) {
+    .tier-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
     .tier-grid { grid-template-columns: 1fr; }
   }
 </style>
