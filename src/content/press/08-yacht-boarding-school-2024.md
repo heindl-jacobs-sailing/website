@@ -1,5 +1,5 @@
 ---
-order: 6
+order: 13
 outlet: "YACHT"
 date: "16. Oktober 2024"
 headline: "Aufregender Tag: Schüler des Sportinternats geben alles für den Olympia-Traum"

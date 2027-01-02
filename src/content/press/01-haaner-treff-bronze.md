@@ -1,5 +1,5 @@
 ---
-order: 2
+order: 5
 outlet: "Haaner Treff"
 date: "7. August 2026"
 headline: "Haaner gewinnt WM-Bronze"

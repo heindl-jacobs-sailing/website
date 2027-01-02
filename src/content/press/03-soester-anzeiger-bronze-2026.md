@@ -1,5 +1,5 @@
 ---
-order: 3
+order: 6
 outlet: "Soester Anzeiger"
 date: "30. Juli 2026"
 headline: "Titel-Traum verpasst: Doch Segeltalent holt Bronze bei Junioren-WM"

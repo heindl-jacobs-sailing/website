@@ -1,5 +1,5 @@
 ---
-order: 7
+order: 14
 outlet: "Soester Anzeiger"
 date: "26. Juli 2024"
 headline: "Werler segelt zu Gold bei der Weltmeisterschaft"
