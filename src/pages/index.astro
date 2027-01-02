@@ -54,8 +54,8 @@ const base = import.meta.env.BASE_URL;
         <h2>LEISTUNG ALS<br />MASSSTAB</h2>
         <p>
           Wir sind Simon Heindl und Conrad Jacobs, U21 Weltmeister und Nationalsegler im 49er. Unser
-          Fokus liegt klar auf den Olympischen Spielen 2028. Simon studiert Wirtschaftspsychologie,
-          Conrad BWL. Als Studenten und Sportsoldaten verbinden wir akademische Methodik mit absolutem
+          Fokus liegt klar auf den Olympischen Spielen 2028. Als Studenten in den Bereichen Wirtschaft
+          und Psychologie sowie als Sportsoldat verbinden wir akademische Methodik mit absolutem
           High-Performance-Sport.
         </p>
         <p>
@@ -93,6 +93,7 @@ const base = import.meta.env.BASE_URL;
         >
           <div class="crew-img" style={`background-image: url(${base}${member.data.photo.replace(/^\//, '')})`}></div>
           <div class="crew-info">
+            {member.data.photoCredit && <span class="crew-credit">Foto: {member.data.photoCredit}</span>}
             <h3>{member.data.name}</h3>
             <span class="crew-role">{member.data.role}</span>
             <p set:html={member.body} />
