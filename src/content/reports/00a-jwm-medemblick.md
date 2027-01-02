@@ -1,5 +1,5 @@
 ---
-order: 1
+order: 5
 dateBadge: "Jul 2026"
 dateFull: "Juli 2026"
 title: "Junioren WM Medemblick"

@@ -1,5 +1,5 @@
 ---
-order: 6
+order: 10
 dateBadge: "Mär 2025"
 dateFull: "März 2025"
 title: "Mallorca Worldcup 2025"

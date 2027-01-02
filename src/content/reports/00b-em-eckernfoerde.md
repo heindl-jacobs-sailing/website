@@ -1,7 +1,7 @@
 ---
-order: 2
-dateBadge: "Jun 2026"
-dateFull: "Juni 2026"
+order: 6
+dateBadge: "Jul 2026"
+dateFull: "Juli 2026"
 title: "EM Eckernförde"
 teaser: "Starker Auftritt im Heimrevier"
 image: "/images/reports/report-7-em-eckernfoerde.jpg"
