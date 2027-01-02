@@ -4,14 +4,14 @@
    x/y = Punkt auf dem Boot, mx/my = Punkt auf dem Handy (mehr Abstand für den Daumen),
    lx/ly = Beschriftung, line = Verbindungslinie. Alles in Einheiten der Zeichnung. */
 const parts = [
-  { id: 'mast', name: 'Mast', value: '8,40 m Carbon', text: 'Hält alle drei Segel und biegt sich mit dem Wind.', x: 311, y: 24, mx: 352, my: 215, lx: -400, ly: 0, line: 'M-150 18H270L302 22' },
-  { id: 'gross', name: 'Großsegel', value: '16,1 m²', text: 'Unser Hauptantrieb. Auf der Kreuz trimmt es der Vorschoter.', x: 240, y: 450, lx: -400, ly: 232, line: 'M-150 250H20L228 442' },
-  { id: 'fock', name: 'Fock', value: '5,1 m²', text: 'Das kleine Segel vorne. Bei der Wende geht es von allein auf die andere Seite.', x: 470, y: 560, lx: 912, ly: 400, line: 'M902 418H740L482 553' },
+  { id: 'mast', name: 'Mast', value: '8,50 m Carbon', text: 'Hält alle drei Segel und biegt sich mit dem Wind.', x: 311, y: 24, mx: 352, my: 215, lx: -400, ly: 0, line: 'M-150 18H270L302 22' },
+  { id: 'gross', name: 'Großsegel', value: '15,0 m²', text: 'Unser Hauptantrieb. Auf der Kreuz trimmt es der Vorschoter.', x: 240, y: 450, lx: -400, ly: 232, line: 'M-150 250H20L228 442' },
+  { id: 'fock', name: 'Fock', value: '6,2 m²', text: 'Das kleine Segel vorne. Bei der Wende geht es von allein auf die andere Seite.', x: 470, y: 560, lx: 912, ly: 400, line: 'M902 418H740L482 553' },
   { id: 'gennaker', name: 'Gennaker', value: '38,0 m²', text: 'Unser größtes Segel. Sobald es oben ist, geht es richtig los.', x: 640, y: 320, lx: 912, ly: 120, line: 'M902 138H780L651 309' },
-  { id: 'crew', name: 'Optimalgewicht', value: '165 kg', text: 'So viel sollten wir zusammen wiegen. Im Trapez halten wir das Boot damit aufrecht.', x: -68, y: 640, mx: -68, my: 606, lx: -400, ly: 480, line: 'M-180 498H-68V626' },
+  { id: 'crew', name: 'Optimalgewicht', value: '160 kg', text: 'So viel sollten wir zusammen wiegen. Im Trapez halten wir das Boot damit aufrecht.', x: -68, y: 640, mx: -68, my: 606, lx: -400, ly: 480, line: 'M-180 498H-68V626' },
   { id: 'wings', name: 'Breite', value: '2,90 m mit Wings', text: 'Je weiter draußen wir stehen, desto mehr Hebel haben wir.', x: 66, y: 780, mx: 225, my: 776, lx: -400, ly: 900, line: 'M-150 918H66V794' },
   { id: 'pinne', name: 'Pinnenausleger', value: '2,50 m Carbon', text: 'Damit steuert Simon, auch wenn er weit draußen im Trapez steht.', x: 4, y: 764, mx: 30, my: 796, lx: -400, ly: 735, line: 'M-150 790H-40L-8 769' },
-  { id: 'rumpf', name: 'Rumpf', value: '4,99 m, 94\u00a0kg', text: 'So leicht, dass wir schon bei wenig Wind gleiten.', x: 600, y: 806, lx: 912, ly: 755, line: 'M902 773H790L740 806H614' },
+  { id: 'rumpf', name: 'Rumpf', value: '4,99 m, 94\u00a0kg', text: 'So leicht, dass wir schon bei wenig Wind gleiten.', x: 585, y: 801, lx: 912, ly: 755, line: 'M902 773H790L745 801H599' },
   { id: 'schwert', name: 'Tiefgang', value: 'ca. 1,45 m', text: 'Das Schwert sorgt dafür, dass wir nicht seitlich wegrutschen.', x: 356, y: 905, lx: 912, ly: 887, line: 'M902 905H370' },
 ];
 const base = import.meta.env.BASE_URL;
@@ -29,6 +29,7 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
         <linearGradient id="ib-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f8fb5" stop-opacity=".42" /><stop offset="1" stop-color="#3f8fb5" stop-opacity="0" /></linearGradient>
         <linearGradient id="ib-fade"><stop offset="0" stop-color="#fff" stop-opacity="0" /><stop offset=".15" stop-color="#fff" /><stop offset=".85" stop-color="#fff" /><stop offset="1" stop-color="#fff" stop-opacity="0" /></linearGradient>
         <mask id="ib-mask" maskUnits="userSpaceOnUse" x="-150" y="780" width="950" height="230"><rect x="-150" y="780" width="950" height="230" fill="url(#ib-fade)" /></mask>
+        <clipPath id="ib-hull-form"><path d="M119 806L360 786L655 766.5L656 772L651 776Q647 798 643.5 811Q642 818 634 820.5C560 840 470 857 380 857C280 857 190 849 122 840Z" /></clipPath>
         <clipPath id="ib-main"><path d="M221 26L307 28Q342 200 363 385L394 610L403 762Q372 705 330 688Q310 681 290 682L141 686L150 560L165 365L180 238L193 138Z" /></clipPath>
       </defs>
 
@@ -87,7 +88,7 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
 
       <!-- Gennaker -->
       <g class="part" data-part="gennaker">
-        <path d="M560 772L655 766L858 714L860 722L662 777L560 782Z" fill="#8b8b93" />
+        <path d="M630 765L654 763L858 712.5L860 720L655 771L630 772Z" fill="#8b8b93" />
         <g class="hoist"><g class="breathe">
           <path d="M327 33C540 85 800 360 858 716Q752 720 642 694C548 585 520 330 327 33Z" fill="#CCFF00" />
           <path d="M327 33C510 130 740 400 858 716C800 360 540 85 327 33Z" fill="#7d9c00" fill-opacity=".38" />
@@ -98,12 +99,17 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
 
       <!-- Rumpf -->
       <g class="part" data-part="rumpf">
-        <path d="M119 806L360 786L682 770L664 826Q560 840 380 846Q240 845 122 837Z" fill="url(#ib-hull)" />
-        <path d="M119 806L330 788.5L318 845Q210 842 122 837Z" fill="#CCFF00" />
-        <path d="M122 829Q400 832 673 798L664 826Q560 840 380 846Q240 845 122 837Z" fill="#000" fill-opacity=".2" />
-        <path d="M119 806L360 786L682 770" fill="none" stroke="#fff" stroke-width="4" />
+        {/* Form nach Fotos von GER 21: Deckskante steht vorne leicht über, steiler Steven, enger Radius unten, Kiel steigt zum Bug an */}
+        <path d="M119 806L360 786L655 766.5L656 772L651 776Q647 798 643.5 811Q642 818 634 820.5C560 840 470 857 380 857C280 857 190 849 122 840Z" fill="url(#ib-hull)" />
+        <g clip-path="url(#ib-hull-form)">
+          <path d="M110 800L331 785L314 870H110Z" fill="#CCFF00" />
+          <path d="M110 829C300 840 480 838 628 812C560 826 480 860 380 870H110Z" fill="#000" fill-opacity=".2" />
+          <path d="M119 812L360 792L651 773" fill="none" stroke="#000" stroke-opacity=".22" stroke-width="3" />
+          <path d="M640 770Q638 800 628 822H660V770Z" fill="#000" fill-opacity=".08" />
+        </g>
+        <path d="M119 806L360 786L654 767.5" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" />
         <image href={`${base}images/gst-logo.png`} x="424" y="787" width="86" height="35.8" />
-        <path class="dim" pathLength="1" d="M119 878H682M119 865V891M682 865V891" />
+        <path class="dim" pathLength="1" d="M119 884H656M119 871V897M656 871V897" />
       </g>
 
       <!-- Wings -->
@@ -158,7 +164,7 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
       </defs>
 
       <!-- Wasser -->
-      <g mask="url(#ib-mask)" class="water">
+      <g mask="url(#ib-mask)" class="water" transform="translate(0 7)">
         <path class="w1" fill="url(#ib-water)" d="M-390 826q30 -10 60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0V1000H-390Z" />
         <path class="w2" fill="none" stroke="#bfe6f5" stroke-opacity=".6" stroke-width="2.5" d="M-390 833q30 9 60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0" />
       </g>
@@ -171,7 +177,7 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
         <path data-hit="mast" d="M299 15H324L384 385L425 784H400L355 385Z" />
         <path data-hit="schwert" d="M328 845H384V960H340Z" />
         <path data-hit="pinne" d="M86 806H122V930H92Z" />
-        <path data-hit="rumpf" d="M119 800L360 786L682 770L664 826L380 846L122 837Z" />
+        <path data-hit="rumpf" d="M119 806L360 786L655 766.5L656 772L651 776Q647 798 643.5 811Q642 818 634 820.5C560 840 470 857 380 857C280 857 190 849 122 840Z" />
         <path data-hit="wings" d="M32 772L300 755L352 790L140 806L32 790Z" />
         <path data-hit="crew" d="M40 792L128 776L30 640L-128 636L-140 720Z" />
         <path data-hit="pinne" d="M112 800L-50 728L-58 746L98 820Z" />
