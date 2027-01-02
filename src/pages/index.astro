@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ActionClip from '../components/ActionClip.astro';
+import InteractiveBoat from '../components/InteractiveBoat.astro';
 import { getCollection } from 'astro:content';
 
 const timelineAll = (await getCollection('timeline')).sort((a, b) => a.data.order - b.data.order);
@@ -147,22 +147,7 @@ const base = import.meta.env.BASE_URL;
       <span class="pre-title">HIGH-TECH SKIFF</span>
       <h2>FORMEL 1 <span class="neon-text">AUF DEM WASSER</span></h2>
     </div>
-    <div class="boat-tech-layout">
-      <div class="boat-tech-visual">
-        <ActionClip name="boot-action" poster="boat-ger21.jpg" alt="49er GER 21 unter Gennaker" width={1200} height={1120} />
-      </div>
-      <div class="boat-tech-grid-compact">
-        <div class="tech-card-compact"><span class="t-num-small">1</span><span><strong>Mast:</strong> 8,50m Carbon</span></div>
-        <div class="tech-card-compact"><span class="t-num-small">2</span><span><strong>Groß:</strong> 16,1 m²</span></div>
-        <div class="tech-card-compact"><span class="t-num-small">3</span><span><strong>Fock:</strong> 5,1 m²</span></div>
-        <div class="tech-card-compact"><span class="t-num-small">4</span><span><strong>Gennaker:</strong> 38,0 m²</span></div>
-        <div class="tech-card-compact"><span class="t-num-small">5</span><span><strong>Optimalgewicht:</strong> 165kg</span></div>
-        <div class="tech-card-compact"><span class="t-num-small">6</span><span><strong>Breite:</strong> 2,74m (Wings)</span></div>
-        <div class="tech-card-compact"><span class="t-num-small">7</span><span><strong>Pinnenausleger:</strong> Carbon 2,50m</span></div>
-        <div class="tech-card-compact"><span class="t-num-small">8</span><span><strong>Rumpf:</strong> 4,99m L / 94kg</span></div>
-        <div class="tech-card-compact"><span class="t-num-small">9</span><span><strong>Tiefgang:</strong> ca 1,45m (Schwert)</span></div>
-      </div>
-    </div>
+    <InteractiveBoat />
   </section>
 
   <section class="cta-partner">
