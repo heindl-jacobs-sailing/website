@@ -6,7 +6,7 @@ import { getCollection } from 'astro:content';
 const timelineAll = (await getCollection('timeline')).sort((a, b) => a.data.order - b.data.order);
 // Preview: die 3 zentralen Punkte (Gründung-Highlight, aktueller Stand, großes Ziel)
 const preview = [
-  timelineAll.find((e) => e.data.order === 7), // GOLD! U23/U21 - Oktober 2025
+  timelineAll.find((e) => e.data.order === 7), // Bestes U23-Team der WM - Oktober 2025
   timelineAll.find((e) => e.data.order === 9), // WM Quiberon - Mai 2026 (JETZT)
   timelineAll.find((e) => e.data.order === 13), // LA 2028
 ].filter(Boolean);
@@ -94,6 +94,7 @@ const base = import.meta.env.BASE_URL;
         >
           <div class="crew-img" style={`background-image: url(${base}${member.data.photo.replace(/^\//, '')})`}></div>
           <div class="crew-info">
+            {member.data.photoCredit && <span class="crew-credit">Foto: {member.data.photoCredit}</span>}
             <h3>{member.data.name}</h3>
             <span class="crew-role">{member.data.role}</span>
             <p set:html={member.body} />
