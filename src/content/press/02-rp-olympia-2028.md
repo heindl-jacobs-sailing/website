@@ -1,5 +1,5 @@
 ---
-order: 1
+order: 4
 outlet: "Rheinische Post (Mettmann)"
 date: "8. August 2026"
 headline: "Simon Heindl segelt Richtung Olympia 2028"

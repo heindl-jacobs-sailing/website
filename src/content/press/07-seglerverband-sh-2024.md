@@ -1,5 +1,5 @@
 ---
-order: 5
+order: 12
 outlet: "Seglerverband Schleswig-Holstein"
 date: "2. Dezember 2024"
 headline: "Meister sind Meeresretter"

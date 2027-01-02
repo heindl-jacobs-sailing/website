@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 9
 outlet: "Kieler Woche (Sailing News)"
 date: "21. Juni 2026"
 headline: "Glanz im 470er, Druck für 49er"
