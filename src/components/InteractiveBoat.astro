@@ -6,15 +6,16 @@
 const parts = [
   { id: 'mast', name: 'Mast', value: '8,50 m Carbon', text: 'Hält alle drei Segel und biegt sich mit dem Wind.', x: 311, y: 24, mx: 352, my: 215, lx: -400, ly: 0, line: 'M-150 18H270L302 22' },
   { id: 'gross', name: 'Großsegel', value: '16,1 m²', text: 'Unser Hauptantrieb. Auf der Kreuz trimmt es der Vorschoter.', x: 240, y: 450, lx: -400, ly: 232, line: 'M-150 250H20L228 442' },
-  { id: 'fock', name: 'Fock', value: '5,1 m²', text: 'Das kleine Segel vorne. Bei der Wende geht es von allein auf die andere Seite.', x: 470, y: 560, lx: 830, ly: 400, line: 'M820 418H700L482 553' },
-  { id: 'gennaker', name: 'Gennaker', value: '38,0 m²', text: 'Unser größtes Segel. Sobald es oben ist, geht es richtig los.', x: 610, y: 310, lx: 830, ly: 120, line: 'M820 138H730L621 300' },
-  { id: 'crew', name: 'Optimalgewicht', value: '165 kg', text: 'So viel sollten wir zusammen wiegen. Im Trapez halten wir das Boot damit aufrecht.', x: -72, y: 716, mx: -112, my: 690, lx: -400, ly: 480, line: 'M-180 498H-72V702' },
+  { id: 'fock', name: 'Fock', value: '5,1 m²', text: 'Das kleine Segel vorne. Bei der Wende geht es von allein auf die andere Seite.', x: 470, y: 560, lx: 912, ly: 400, line: 'M902 418H740L482 553' },
+  { id: 'gennaker', name: 'Gennaker', value: '38,0 m²', text: 'Unser größtes Segel. Sobald es oben ist, geht es richtig los.', x: 640, y: 320, lx: 912, ly: 120, line: 'M902 138H780L651 309' },
+  { id: 'crew', name: 'Optimalgewicht', value: '165 kg', text: 'So viel sollten wir zusammen wiegen. Im Trapez halten wir das Boot damit aufrecht.', x: -68, y: 640, mx: -68, my: 606, lx: -400, ly: 480, line: 'M-180 498H-68V626' },
   { id: 'wings', name: 'Breite', value: '2,74 m mit Wings', text: 'Je weiter draußen wir stehen, desto mehr Hebel haben wir.', x: 66, y: 780, mx: 225, my: 776, lx: -400, ly: 900, line: 'M-150 918H66V794' },
-  { id: 'pinne', name: 'Pinnenausleger', value: '2,50 m Carbon', text: 'Damit steuert Simon, auch wenn er weit draußen im Trapez steht.', x: 0, y: 747, mx: 35, my: 795, lx: -400, ly: 735, line: 'M-150 790H-43L-10 757' },
-  { id: 'rumpf', name: 'Rumpf', value: '4,99 m, 94\u00a0kg', text: 'So leicht, dass wir schon bei wenig Wind gleiten.', x: 560, y: 806, lx: 830, ly: 700, line: 'M820 718L700 806H574' },
-  { id: 'schwert', name: 'Tiefgang', value: 'ca. 1,45 m', text: 'Das Schwert sorgt dafür, dass wir nicht seitlich wegrutschen.', x: 356, y: 905, lx: 830, ly: 887, line: 'M820 905H370' },
+  { id: 'pinne', name: 'Pinnenausleger', value: '2,50 m Carbon', text: 'Damit steuert Simon, auch wenn er weit draußen im Trapez steht.', x: 4, y: 764, mx: 30, my: 796, lx: -400, ly: 735, line: 'M-150 790H-40L-8 769' },
+  { id: 'rumpf', name: 'Rumpf', value: '4,99 m, 94\u00a0kg', text: 'So leicht, dass wir schon bei wenig Wind gleiten.', x: 600, y: 806, lx: 912, ly: 755, line: 'M902 773H790L740 806H614' },
+  { id: 'schwert', name: 'Tiefgang', value: 'ca. 1,45 m', text: 'Das Schwert sorgt dafür, dass wir nicht seitlich wegrutschen.', x: 356, y: 905, lx: 912, ly: 887, line: 'M902 905H370' },
 ];
-const vb = { x: -400, y: -10, w: 1480, h: 1010 };
+const base = import.meta.env.BASE_URL;
+const vb = { x: -400, y: -10, w: 1560, h: 1010 };
 const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
 ---
 
@@ -51,7 +52,8 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
             <rect class="cloth" x="130" y="20" width="290" height="750" fill="url(#ib-sail)" />
             <path d="M120 133L420 155V190L120 168Z" fill="#0c0c0c" /><path d="M120 168L420 190V222L120 200Z" fill="#d8232a" /><path d="M120 200L420 222V254L120 234Z" fill="#fdc70c" />
             <g class="seams"><path d="M120 133L420 155M120 236L420 256M120 370L420 384M120 529L420 540" /></g>
-            <path d="M141 686L225 400M141 686L300 440M141 686L380 560M221 26L330 150" stroke="#000" stroke-opacity=".28" fill="none" />
+            <path class="klasse" transform="translate(185.5 15.5) scale(.2)" fill-rule="evenodd" d="M228 270L284 206Q302 184 300 172Q290 170 280 166Q270 158 278 143Q292 122 312 126Q328 132 325 150Q320 172 306 192L345 166Q358 192 362 222Q346 212 332 218L248 300ZM296 302Q290 340 304 358Q330 366 352 350Q333 320 338 285Q345 238 378 238Q412 244 411 292Q404 350 372 384Q340 406 310 392Q270 360 296 302ZM357 340Q345 300 372 278Q395 262 401 274Q404 300 388 320Q374 336 357 340ZM392 522Q372 490 384 440Q400 390 440 350Q485 312 522 314Q556 322 554 360Q546 410 510 440Q470 462 432 434Q402 452 398 490Q398 508 392 522ZM441 411Q480 360 520 332Q538 326 538 345Q528 385 490 415Q462 430 441 411ZM588 397L594 406L524 598L508 603L484 568L446 595L428 575L464 541L452 521L468 503L488 522Q550 470 588 397ZM505 541L562 482L526 563Z" />
+            <path d="M141 686L225 400M141 686L300 440M141 686L380 560" stroke="#000" stroke-opacity=".28" fill="none" />
             <path d="M206 674Q216 622 250 612Q300 601 346 611L277 674Z" fill="#121212" fill-opacity=".55" />
             <path d="M292 683L394 592L403 762Q372 705 330 688Z" fill="#9b9ba1" /><path d="M322 677L384 620L392 730Q368 695 322 677Z" fill="#45454b" />
           </g>
@@ -80,27 +82,28 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
 
       <!-- Wanten -->
       <g class="rig" fill="none" stroke="#d5d5d8" stroke-width="1.5" stroke-opacity=".65">
-        <path d="M341 172V782M341 172L374 784M341 172L374 236L645 772M338 700L408 780M787 758L640 812" />
+        <path d="M341 172V782M341 172L374 784M341 172L374 236L645 772M338 700L408 780" />
       </g>
 
       <!-- Gennaker -->
       <g class="part" data-part="gennaker">
-        <path d="M636 770L786 755L787 761L640 779Z" fill="#8b8b93" />
+        <path d="M560 772L655 766L858 714L860 722L662 777L560 782Z" fill="#8b8b93" />
         <g class="hoist"><g class="breathe">
-          <path d="M327 33C620 70 755 290 780 743Q700 738 622 718C520 520 500 250 327 33Z" fill="#CCFF00" />
-          <path d="M327 33C560 130 700 400 780 743C755 290 620 70 327 33Z" fill="#7d9c00" fill-opacity=".38" />
-          <path d="M327 33C560 130 700 400 780 743M492 354Q570 350 668 318M327 33Q590 330 672 730M327 33Q545 330 560 600M510 500Q620 520 780 743M560 600Q650 620 780 743" fill="none" stroke="#223" stroke-opacity=".4" stroke-width="1.5" />
-          <path d="M622 718C520 520 500 250 327 33C620 70 755 290 780 743Q700 738 622 718Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" />
+          <path d="M327 33C540 85 800 360 858 716Q752 720 642 694C548 585 520 330 327 33Z" fill="#CCFF00" />
+          <path d="M327 33C510 130 740 400 858 716C800 360 540 85 327 33Z" fill="#7d9c00" fill-opacity=".38" />
+          <path d="M327 33C510 130 740 400 858 716M503 345Q580 345 668 290M327 33Q600 330 716 710M327 33Q560 330 592 585M525 470Q660 520 858 716M566 585Q690 610 858 716" fill="none" stroke="#223" stroke-opacity=".4" stroke-width="1.5" />
+          <path d="M327 33C540 85 800 360 858 716Q752 720 642 694C548 585 520 330 327 33Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" />
         </g></g>
       </g>
 
       <!-- Rumpf -->
       <g class="part" data-part="rumpf">
-        <path d="M119 806L360 786L663 775Q652 812 634 823Q560 834 380 845Q240 844 122 837Z" fill="url(#ib-hull)" />
+        <path d="M119 806L360 786L682 770L664 826Q560 840 380 846Q240 845 122 837Z" fill="url(#ib-hull)" />
         <path d="M119 806L330 788.5L318 845Q210 842 122 837Z" fill="#CCFF00" />
-        <path d="M122 831Q380 834 636 820L634 823Q560 834 380 845Q240 844 122 837Z" fill="#000" fill-opacity=".22" />
-        <path d="M119 806L360 786L663 775" fill="none" stroke="#fff" stroke-width="4" />
-        <path class="dim" pathLength="1" d="M119 878H663M119 865V891M663 865V891" />
+        <path d="M122 829Q400 832 673 798L664 826Q560 840 380 846Q240 845 122 837Z" fill="#000" fill-opacity=".2" />
+        <path d="M119 806L360 786L682 770" fill="none" stroke="#fff" stroke-width="4" />
+        <image href={`${base}images/gst-logo.png`} x="424" y="787" width="86" height="35.8" />
+        <path class="dim" pathLength="1" d="M119 878H682M119 865V891M682 865V891" />
       </g>
 
       <!-- Wings -->
@@ -114,22 +117,44 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
       <!-- Crew im Trapez, Steuermann hinten mit Pinnenausleger -->
       <g class="part" data-part="crew">
         <g class="crew">
-          <path d="M341 172L10 729M341 172L-53 729" stroke="#d5d5d8" stroke-width="1.5" stroke-opacity=".75" />
-          <g transform="translate(98 774) rotate(-60)"><use href="#ib-sailor" /></g>
-          <g transform="translate(36 779) rotate(-62)"><use href="#ib-sailor" /></g>
+          <path d="M341 172L14 718M341 172L-58 730" stroke="#d5d5d8" stroke-width="1.5" stroke-opacity=".75" />
+          <use href="#ib-sailor" transform="translate(114 768) rotate(3)" />
+          <use href="#ib-sailor" transform="translate(42 779)" />
         </g>
       </g>
       <g class="part" data-part="pinne">
-        <path class="tiller" d="M122 807L106 808L-50 719" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path class="tiller" d="M122 807L106 808L-54 737" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
       </g>
       <defs>
-        <g id="ib-sailor">
-          <path d="M-5 -2L-7 -50L-4 -95M8 0L10 -50L6 -95" fill="none" stroke="#2c2c31" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
-          <path d="M-9 -3H2M4 -1H16" stroke="#fff" stroke-width="7" stroke-linecap="round" />
-          <path d="M11 -143L32 -122L16 -99" fill="none" stroke="#3a3a41" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
-          <path d="M-13 -88H13L17 -146Q15 -157 0 -158Q-15 -157 -17 -146Z" fill="#CCFF00" /><path d="M-14 -88H14L14 -104H-14Z" fill="#121212" />
-          <circle cx="1" cy="-175" r="13" fill="#e2b18f" /><path d="M-13 -171Q-15 -191 1 -191Q15 -191 15 -178Q2 -181 -5 -167Z" fill="#fff" />
+        {/* Blick wie auf unseren Fotos: Füße auf dem Wing (0/0), Körper nach hinten außen gestreckt, Gesicht nach vorne */}
+        <g id="ib-sailor" stroke-linejoin="round" stroke-linecap="round">
+          <g transform="translate(13 -7)">
+            <path d="M-96 -16C-80 -9 -62 -9 -47 -14L-9 -3L-2 -14L-44 -35C-62 -42 -80 -46 -92 -46Z" fill="#303740" />
+            <path d="M-10 -13Q0 -15 9 -11Q17 -8 16 -2Q5 4 -9 3Z" fill="#0c0d0f" stroke="#59616b" stroke-width="1" />
+          </g>
+          <path d="M-108 -18C-88 -8 -68 -7 -50 -11L-9 3L-2 -10L-46 -31C-62 -42 -80 -49 -93 -50Z" fill="#4a5562" />
+          <path d="M-92 -44C-76 -42 -62 -36 -46 -27L-6 -8" fill="none" stroke="#7d8896" stroke-width="2" />
+          <path d="M-10 -12Q0 -14 9 -10Q18 -7 16 -1Q5 5 -10 4Z" fill="#101215" stroke="#7b858f" stroke-width="1.2" />
+          {/* hinterer Arm */}
+          <path d="M-134 -80L-106 -70" fill="none" stroke="#8d989d" stroke-width="12" /><path d="M-106 -70L-84 -66" fill="none" stroke="#c9976f" stroke-width="8" /><circle cx="-81" cy="-65" r="5.5" fill="#3c4f5c" />
+          {/* Hals, Shirt, Weste */}
+          <path d="M-152 -102L-138 -101L-134 -84L-156 -82Z" fill="#9faaaf" />
+          <path d="M-105 -18Q-90 -28 -91 -51Q-103 -74 -128 -88Q-148 -97 -162 -86Q-171 -75 -162 -59Q-144 -36 -119 -20Q-111 -15 -105 -18Z" fill="#1f4659" stroke="#4b7a90" stroke-width="1.5" />
+          <path d="M-98 -60Q-111 -42 -121 -22" fill="none" stroke="#0f2733" stroke-width="5" />
+          <path d="M-163 -84Q-150 -92 -136 -83" fill="none" stroke="#CCFF00" stroke-width="3" />
+          <ellipse cx="-116" cy="-64" rx="11" ry="11" fill="#fff" /><use href="#ib-gst" x="-125" y="-73" width="18" height="18" />
+          {/* vorderer Arm zur Schot */}
+          <path d="M-154 -70L-137 -42" fill="none" stroke="#aeb9be" stroke-width="16" /><path d="M-136 -41L-106 -41" fill="none" stroke="#dba880" stroke-width="10" /><path d="M-106 -41L-97 -42" stroke="#4a606e" stroke-width="12" />
+          {/* Kopf mit Cap und Brille */}
+          <path d="M-157 -118Q-160 -104 -152 -99L-146 -102L-146 -118Z" fill="#c2934f" />
+          <path d="M-152 -119L-131 -118Q-129 -112 -127 -108L-130 -106Q-130 -98 -138 -97Q-148 -97 -151 -105Z" fill="#e6b48f" />
+          <path d="M-147 -117L-129 -115Q-127 -108 -133 -107Q-142 -107 -147 -113Z" fill="#1f9ad6" /><path d="M-143 -115L-135 -114" stroke="#a9e2ff" stroke-width="1.6" />
+          <path d="M-138 -101Q-134 -101 -132 -103" fill="none" stroke="#8a4b34" stroke-width="1.4" />
+          <path d="M-159 -115Q-161 -133 -145 -133Q-131 -133 -130 -120L-114 -117Q-113 -114 -118 -114L-134 -116Q-148 -119 -159 -115Z" fill="#fff" /><path d="M-130 -120L-145 -120" stroke="#c9ced1" stroke-width="1.2" />
+          <use href="#ib-gst" x="-148" y="-131" width="10" height="10" />
         </g>
+        {/* Nur das Zeichen aus dem Logo des German Sailing Teams */}
+        <symbol id="ib-gst" viewBox="22 6 192 196"><image href={`${base}images/gst-logo.png`} width="500" height="208" /></symbol>
       </defs>
 
       <!-- Wasser -->
@@ -140,16 +165,16 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
 
       <!-- Unsichtbare, ruhende Flächen für Maus und Finger -->
       <g class="hits">
-        <path data-hit="gennaker" d="M327 33C620 70 755 290 780 743Q700 738 622 718C520 520 500 250 327 33Z" />
+        <path data-hit="gennaker" d="M327 33C540 85 800 360 858 716Q752 720 642 694C548 585 520 330 327 33Z" />
         <path data-hit="fock" d="M374 236L643 770H447Z" />
         <path data-hit="gross" d="M221 26H307L363 385L394 610L403 762L330 700H128L165 365Z" />
         <path data-hit="mast" d="M299 15H324L384 385L425 784H400L355 385Z" />
         <path data-hit="schwert" d="M328 845H384V960H340Z" />
         <path data-hit="pinne" d="M86 806H122V930H92Z" />
-        <path data-hit="rumpf" d="M119 800L360 786L663 775L634 823L380 845L122 837Z" />
+        <path data-hit="rumpf" d="M119 800L360 786L682 770L664 826L380 846L122 837Z" />
         <path data-hit="wings" d="M32 772L300 755L352 790L140 806L32 790Z" />
-        <path data-hit="crew" d="M36 790L110 770L-30 668L-120 664L-146 706Z" />
-        <path data-hit="pinne" d="M110 800L-54 711L-60 727L96 818Z" />
+        <path data-hit="crew" d="M40 792L128 776L30 640L-128 636L-140 720Z" />
+        <path data-hit="pinne" d="M112 800L-50 728L-58 746L98 820Z" />
       </g>
 
       <g class="lines">{parts.map((p) => (<g data-line={p.id}><path class="halo" d={p.line} /><path d={p.line} /></g>))}</g>
@@ -206,6 +231,8 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
   .is-active .cloth, .is-active .mast, .is-active .rudder { fill: var(--volt); }
   .is-active .tiller { stroke: var(--volt); stroke-width: 8; }
   .is-active .blade path, .is-active .wing path:last-child { fill: var(--volt); }
+  .klasse { fill: #ccff00; transition: fill 0.35s ease; }
+  .is-active .klasse { fill: #121212; }
   .seams { stroke: #ccff00; stroke-width: 3; fill: none; transition: stroke 0.35s ease; }
   .is-active .seams { stroke: #121212; }
   .num { fill: #fff; font-family: 'Inter', sans-serif; font-weight: 700; transition: fill 0.35s ease; }
@@ -215,7 +242,7 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
   .is-active .dim, .is-active .draw { opacity: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 0.9s ease-out; }
 
   /* Bewegung am Boot */
-  .hoist { transform-origin: 780px 743px; }
+  .hoist { transform-origin: 858px 716px; }
   .breathe { transform-origin: 327px 33px; animation: breathe 4s ease-in-out infinite alternate; }
   .billow-main { transform-origin: 360px 400px; }
   .billow-jib { transform-origin: 374px 236px; }
@@ -223,7 +250,7 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
   .wing { transform-origin: 345px 785px; }
   .rudder { transform-origin: 119px 820px; }
   .tiller { transform-origin: 106px 808px; }
-  .crew { transform-origin: 66px 777px; }
+  .crew { transform-origin: 78px 775px; }
   .hoist.run, .is-active .hoist { animation: hoist 1.3s cubic-bezier(0.3, 0.8, 0.3, 1) both; }
   .is-active .billow-main { animation: billow 1.6s ease-in-out; }
   .is-active .billow-jib { animation: billow 1.6s ease-in-out; }
@@ -266,7 +293,7 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
 
   /* Beschriftungen rund ums Boot */
   .iboat-labels { list-style: none; margin: 0; padding: 0; }
-  .iboat-labels li { position: absolute; width: 17%; }
+  .iboat-labels li { position: absolute; width: 16%; }
   .iboat-labels button { display: block; width: 100%; padding: 0; border: 0; background: none; color: var(--text-gray); font: inherit; text-align: left; cursor: pointer; }
   .iboat-labels button:focus-visible { outline: 2px solid var(--volt); outline-offset: 6px; border-radius: 2px; }
   .l-name { display: block; font-size: 0.95rem; line-height: 1.5; transition: color 0.2s ease; }
@@ -280,9 +307,9 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
   @media (max-width: 1239px) {
     .iboat { max-width: 640px; }
     .iboat-hint { margin-bottom: 4px; }
-    /* Nur der Ausschnitt mit dem Boot, 960 der 1480 Einheiten breit */
+    /* Nur der Ausschnitt mit dem Boot, 1030 der 1560 Einheiten breit */
     .iboat-stage { overflow: hidden; }
-    .iboat-svg { width: 154.17%; margin-left: -25.5%; }
+    .iboat-svg { width: 151.46%; margin-left: -23.3%; }
     .iboat-labels, .lines { display: none; }
     .dot { transform: translate(var(--mx), var(--my)) scale(2.1); }
     .iboat-panel { display: grid; grid-template-columns: 48px minmax(0, 1fr) 48px; gap: 12px; align-items: center; margin-top: 8px; }
