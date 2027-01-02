@@ -77,7 +77,7 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 .intro-text p { color: var(--text-gray); font-size: 1.1rem; margin-bottom: 25px; }
 .visual-box { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid #333; width: 100%; display: block; box-shadow: 0 10px 40px rgba(0,0,0,0.5); transition: transform 0.3s ease; }
 .visual-box:hover { transform: translateY(-5px); border-color: var(--neon-volt); }
-.visual-box img { width: 100%; display: block; }
+.visual-box img { width: 100%; height: auto; display: block; }
 .caption { position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.8); padding: 15px; text-align: center; font-size: 0.8rem; font-weight: 700; color: var(--neon-volt); }
 
 /* --- CREW SECTION --- */
@@ -97,6 +97,10 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
   .drone-section { padding-top: 70px; }
   .drone-section .drone-clip .action-clip { aspect-ratio: 4 / 5; max-height: none; }
 }
+.crew-lead { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 40px; }
+.crew-lead .section-header { margin-bottom: 0; }
+.crew-lead .section-header p { margin: 0; }
+.crew-photo { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #333; }
 .crew-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
 .crew-card {
   display: block;
@@ -282,6 +286,9 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
   }
   .hero-content h1 { font-size: 3.5rem; }
   .intro-grid, .crew-grid { grid-template-columns: 1fr; gap: 40px; }
+  .crew-lead { grid-template-columns: 1fr; gap: 30px; }
+  .crew-lead .section-header { order: -1; text-align: center; }
+  .crew-lead .section-header p { margin: 0 auto; }
   .hero-scroll-indicator { left: 5%; }
   .tl-preview-grid { grid-template-columns: 1fr; }
 

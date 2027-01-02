@@ -1,5 +1,5 @@
 ---
-order: 7
+order: 10
 dateBadge: "Mär 2026"
 dateFull: "März 2026"
 title: "MSC Regatta"
