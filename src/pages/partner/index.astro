@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import ActionClip from '../../components/ActionClip.astro';
 import { getCollection } from 'astro:content';
 
 const sponsors = (await getCollection('sponsors')).sort((a, b) => a.data.order - b.data.order);
@@ -9,20 +8,12 @@ const base = import.meta.env.BASE_URL;
 
 <BaseLayout title="Partner">
   <section class="intro-section">
-    <div class="section-header center">
-      <span class="pre-title">WERDEN SIE TEIL DER CREW</span>
-      <h2>INVESTIEREN SIE IN<br />OLYMPISCHE SPITZENLEISTUNG</h2>
-    </div>
-
-    <div class="partner-clip">
-      <ActionClip
-        name="partner-action"
-        poster="partner-crew.jpg"
-        alt="Simon Heindl und Conrad Jacobs im Trapez an Bord ihres 49er"
-        width={1600}
-        height={933}
-        lazy={false}
-      />
+    <div class="partner-intro">
+      <div class="section-header">
+        <span class="pre-title">WERDEN SIE TEIL DER CREW</span>
+        <h2>INVESTIEREN SIE IN<br />OLYMPISCHE SPITZENLEISTUNG</h2>
+      </div>
+      <img src={`${base}images/partner-gennaker.jpg`} alt="GER 21 unter Gennaker, Simon Heindl und Conrad Jacobs im Trapez" width="1200" height="1440" />
     </div>
 
     <div class="budget-box">
@@ -175,11 +166,13 @@ const base = import.meta.env.BASE_URL;
 </BaseLayout>
 
 <style>
-  .partner-clip { max-width: 1000px; margin: 0 auto; }
-  @media (max-width: 768px) {
-    /* Hochformat wie das Handy-Video, damit die beiden groß zu sehen sind */
-    .partner-clip :global(.action-clip) { aspect-ratio: 4 / 5; }
-    .partner-clip :global(.action-clip img) { object-position: 22% center; }
+  /* Hochformat, damit das ganze Rigg zu sehen ist; deshalb neben dem Text statt darunter */
+  .partner-intro { display: grid; grid-template-columns: 1.1fr 1fr; gap: 50px; align-items: center; max-width: 1100px; margin: 0 auto; }
+  .partner-intro .section-header { margin: 0; }
+  .partner-intro .section-header h2 { font-size: clamp(2rem, 3.2vw, 2.8rem); overflow-wrap: break-word; }
+  .partner-intro img { display: block; width: 100%; height: auto; border: 1px solid #333; border-radius: 8px; }
+  @media (max-width: 900px) {
+    .partner-intro { grid-template-columns: 1fr; gap: 30px; text-align: center; }
   }
 
   .budget-box {
