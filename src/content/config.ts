@@ -7,10 +7,10 @@ const timeline = defineCollection({
   type: 'content',
   schema: z.object({
     date: z.string(), // Anzeige-Text, z.B. "Oktober 2025"
-    chapter: z.string(), // Kapitel-Überschrift; gleiche Schreibweise = gleiches Kapitel
+    chapter: z.number(), // 1 bis 3, Überschriften stehen in src/pages/unser-weg/index.astro
     order: z.number(), // aufsteigend, größere Zahl = weiter in der Zukunft
     title: z.string(),
-    sign: z.string(), // großes Wort auf der Karte, solange es kein Foto gibt
+    sign: z.string(), // Kurzwort in Neon: auf dem Foto als Schild, ohne Foto groß auf der Karte
     signNote: z.string().optional(),
     image: z.string().optional(), // Pfad unter /public/
     imageAlt: z.string().optional(),

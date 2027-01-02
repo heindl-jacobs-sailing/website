@@ -1,6 +1,6 @@
 ---
 date: "Juli und November 2026"
-chapter: "Kurs auf LA"
+chapter: 3
 order: 7
 title: "Zwei Medaillen in einem Jahr"
 sign: "2 Medaillen"

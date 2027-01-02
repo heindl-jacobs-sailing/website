@@ -1,10 +1,11 @@
 ---
 date: "Juli 2024"
-chapter: "Schritt für Schritt nach vorn"
+chapter: 2
 order: 3
 title: "U21-Weltmeister"
 sign: "Gold"
-signNote: "Junioren-WM, U21"
+image: "/images/weg/junioren-wm-2024.jpg"
+imageAlt: "Simon Heindl und Conrad Jacobs mit ihren Pokalen nach der Junioren-WM 2024"
 report: "junioren-wm-2024"
 also:
   - { date: "September 2024", text: "Dänischer Meister" }

@@ -1,6 +1,6 @@
 ---
 date: "2027"
-chapter: "Kurs auf LA"
+chapter: 3
 order: 8
 title: "Die Qualifikation beginnt"
 sign: "2027"

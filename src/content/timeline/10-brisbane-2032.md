@@ -1,6 +1,6 @@
 ---
 date: "2032"
-chapter: "Kurs auf LA"
+chapter: 3
 order: 10
 title: "Und danach? Brisbane 2032"
 sign: "Brisbane"

@@ -1,13 +1,13 @@
 ---
 date: "Juli 2026"
-chapter: "Kurs auf LA"
+chapter: 3
 order: 6
 title: "Platz zehn in Europa, direkt vor der Haustür"
 sign: "Top 10"
-image: "/images/reports/2026/kiel-ger21-ger182.jpg"
-imageAlt: "GER 21 im Training auf der Kieler Förde"
+image: "/images/reports/2026/kiel-gennaker.jpg"
+imageAlt: "GER 21 mit weißem Gennaker auf der Kieler Förde"
 imageCaption: "Training auf der Kieler Förde, Juni 2026"
-imagePosition: "left center"
+imagePosition: "center bottom"
 report: "em-eckernfoerde"
 ---
 

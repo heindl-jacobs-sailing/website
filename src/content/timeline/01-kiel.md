@@ -1,6 +1,6 @@
 ---
 date: "2022"
-chapter: "Wie alles begann"
+chapter: 1
 order: 1
 title: "Kiel, Sportinternat, ein Boot"
 sign: "Kiel"
