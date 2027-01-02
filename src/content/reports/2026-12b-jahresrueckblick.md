@@ -62,14 +62,14 @@ Bronze bei der Junioren-WM, Silber bei der Junioren-EM und Platz 14 bei der Euro
   <figcaption>Nach der Siegerehrung in Medemblik: Silber und Bronze für Deutschland</figcaption>
 </figure>
 
-**November: Silber in Vilamoura.** Bei der [Junioren-Europameisterschaft](/aktuell/joem-vilamoura/) in Portugal wurden die beiden Vize-Europameister in der U23-Wertung. Keine zwei Wochen später bestätigten sie die Form beim [Portugal Grand Prix](/aktuell/portugal-grand-prix-2026/) mit Platz fünf unter 63 Booten.
+**November: Silber in Vilamoura.** Bei der [Junioren-Europameisterschaft](/aktuell/joem-vilamoura/) in Portugal wurden die beiden Vize-Europameister in der U23-Wertung. Keine zwei Wochen später bestätigten sie die Form beim Portugal Grand Prix mit Platz fünf unter 63 Booten.
 
 <figure>
   <img src="/images/reports/report-9-joem-vilamoura.jpg" alt="GER 21 mit orangem Gennaker vor Vilamoura" loading="lazy" />
   <figcaption>Auf dem Weg zu Silber vor Vilamoura. Foto: Prow Media / Vilamoura Sailing</figcaption>
 </figure>
 
-**Dezember: Training in Cádiz.** Zum Jahresabschluss ging es für gut zwei Wochen zum [Wintertraining nach Südspanien](/aktuell/wintertraining-cadiz-2026/), um an Starts, Taktik und Strategie für die neue Saison zu arbeiten.
+**Dezember: Training in Cádiz.** Zum Jahresabschluss ging es für gut zwei Wochen zum Wintertraining nach Südspanien, um an Starts, Taktik und Strategie für die neue Saison zu arbeiten.
 
 2027 geht es um viel: Die Europameisterschaft und die Qualifikation für die Olympischen Spiele 2028 in Los Angeles stehen an.
 
