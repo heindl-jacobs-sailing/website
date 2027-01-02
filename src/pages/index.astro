@@ -84,16 +84,10 @@ const base = import.meta.env.BASE_URL;
       <h2>SYNERGIE AUF<br />DEM WASSER</h2>
       <p>Segeln im 49er ist wie Schach bei 40 km/h auf einer instabilen Plattform.</p>
     </div>
-    <div class="crew-clip">
-      <ActionClip
-        name="crew-action"
-        poster="crew-action.jpg"
-        posterSmall="crew-action-handy.jpg"
-        alt="Simon Heindl und Conrad Jacobs lachend im Trapez, dicht über dem Wasser"
-        width={1600}
-        height={900}
-      />
-    </div>
+    <picture class="crew-photo">
+      <source media="(max-width: 768px)" srcset={`${base}images/crew-an-bord-handy.jpg`} />
+      <img src={`${base}images/crew-an-bord.jpg`} alt="Simon Heindl und Conrad Jacobs unter dem Großbaum ihres 49er" width="1600" height="900" loading="lazy" />
+    </picture>
     <div class="crew-grid">
       {team.map((member) => (
         <button
@@ -152,6 +146,23 @@ const base = import.meta.env.BASE_URL;
     </div>
     <div class="center-btn" style="margin-top: 40px; text-align: center;">
       <a href={`${base}road-to-gold/`} class="btn-outline">Komplette Timeline ansehen</a>
+    </div>
+  </section>
+
+  <section class="drone-section">
+    <div class="section-header center">
+      <span class="pre-title">GER 21 IM TRAINING</span>
+      <h2>SO SIEHT DAS VON OBEN AUS</h2>
+    </div>
+    <div class="drone-clip">
+      <ActionClip
+        name="drohne"
+        poster="drohne.jpg"
+        posterSmall="drohne-handy.jpg"
+        alt="Blick von oben auf den 49er: Simon Heindl und Conrad Jacobs hängen im Trapez über dem Wasser"
+        width={1556}
+        height={876}
+      />
     </div>
   </section>
 
