@@ -4,7 +4,7 @@ dateBadge: "Nov 2026"
 dateFull: "November 2026"
 title: "Junioren-EM Vilamoura"
 teaser: "Silber: Vize-Europameister U23"
-image: "/images/boat.jpg"
+image: "/images/reports/report-9-joem-vilamoura.jpg"
 urlSlug: "joem-vilamoura"
 ---
 
@@ -19,5 +19,7 @@ Gold ging an Lorenzo Pezzilli und Tobia Torroni aus Italien, die über die gesam
 Die Silbermedaille rundet eine starke Saison 2026 ab: Nach Bronze bei der Junioren-Weltmeisterschaft in Medemblik im Sommer stehen Heindl und Jacobs erneut auf dem Podium einer internationalen Meisterschaft. Mit diesem Ergebnis geht das Team in die Wintervorbereitung auf die Saison 2027, in der die Europameisterschaft und die Qualifikation für Los Angeles 2028 im Mittelpunkt stehen.
 
 Ein besonderer Dank gilt dem Trainer- und Betreuungsteam sowie allen Partnern, Förderern und Unterstützern, die diese Saison möglich gemacht haben.
+
+*Foto: Prow Media / Vilamoura Sailing*
 
 *Simon Heindl & Conrad Jacobs*
