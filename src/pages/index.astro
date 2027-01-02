@@ -5,7 +5,7 @@ import { getCollection } from 'astro:content';
 const timelineAll = (await getCollection('timeline')).sort((a, b) => a.data.order - b.data.order);
 // Preview: die 3 zentralen Punkte (Gründung-Highlight, aktueller Stand, großes Ziel)
 const preview = [
-  timelineAll.find((e) => e.data.order === 7), // GOLD! U23/U21 - Oktober 2025
+  timelineAll.find((e) => e.data.order === 7), // Bestes U23-Team der WM - Oktober 2025
   timelineAll.find((e) => e.data.order === 9), // WM Quiberon - Mai 2026 (JETZT)
   timelineAll.find((e) => e.data.order === 13), // LA 2028
 ].filter(Boolean);
@@ -54,8 +54,8 @@ const base = import.meta.env.BASE_URL;
         <h2>LEISTUNG ALS<br />MASSSTAB</h2>
         <p>
           Wir sind Simon Heindl und Conrad Jacobs, U21 Weltmeister und Nationalsegler im 49er. Unser
-          Fokus liegt klar auf den Olympischen Spielen 2028. Als Studenten in den Bereichen Wirtschaft
-          und Psychologie sowie als Sportsoldat verbinden wir akademische Methodik mit absolutem
+          Fokus liegt klar auf den Olympischen Spielen 2028. Simon studiert Wirtschaftspsychologie,
+          Conrad BWL. Als Studenten und Sportsoldaten verbinden wir akademische Methodik mit absolutem
           High-Performance-Sport.
         </p>
         <p>
