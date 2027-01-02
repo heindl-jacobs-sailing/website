@@ -87,15 +87,16 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 .section-header h2 { font-size: 3rem; line-height: 1.1; margin-bottom: 15px;}
 .section-header p { color: var(--text-gray); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
 
-/* Breiter Streifen mit dem Drohnenclip, bewusst ohne weitere Inhalte */
-.drone-section { padding: 100px 0 0; }
-.drone-section .section-header { padding: 0 8%; margin-bottom: 40px; }
-/* nicht breiter als der Clip selbst, sonst wird er auf großen Monitoren unscharf */
-.drone-clip { max-width: 1600px; margin: 0 auto; }
-.drone-section .drone-clip .action-clip { aspect-ratio: 2 / 1; width: 100%; max-height: 85vh; border: 0; border-radius: 0; }
+/* Drohnenclip, bewusst ohne weitere Inhalte */
+.drone-section { padding: 100px 8%; }
+.drone-section .section-header { margin-bottom: 40px; }
+/* nicht breiter als der Clip selbst, damit er scharf bleibt, und immer ganz im Fenster */
+.drone-clip { width: 100%; max-width: min(1152px, 127vh); margin: 0 auto; }
+.drone-clip .action-clip { aspect-ratio: 3 / 2; }
 @media (max-width: 768px) {
-  .drone-section { padding-top: 70px; }
-  .drone-section .drone-clip .action-clip { aspect-ratio: 4 / 5; max-height: none; }
+  .drone-section { padding: 70px 6%; }
+  .drone-clip { max-width: none; }
+  .drone-clip .action-clip { aspect-ratio: 4 / 5; }
 }
 .crew-lead { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 40px; }
 .crew-lead .section-header { margin-bottom: 0; }
