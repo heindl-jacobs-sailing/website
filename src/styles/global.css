@@ -87,6 +87,17 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 .section-header h2 { font-size: 3rem; line-height: 1.1; margin-bottom: 15px;}
 .section-header p { color: var(--text-gray); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
 
+/* Drohnenclip, bewusst ohne weitere Inhalte */
+.drone-section { padding: 100px 8%; }
+.drone-section .section-header { margin-bottom: 40px; }
+/* nicht breiter als der Clip selbst, damit er scharf bleibt, und immer ganz im Fenster */
+.drone-clip { width: 100%; max-width: min(1152px, 127vh); margin: 0 auto; }
+.drone-clip .action-clip { aspect-ratio: 3 / 2; }
+@media (max-width: 768px) {
+  .drone-section { padding: 70px 6%; }
+  .drone-clip { max-width: none; }
+  .drone-clip .action-clip { aspect-ratio: 4 / 5; }
+}
 .crew-lead { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 40px; }
 .crew-lead .section-header { margin-bottom: 0; }
 .crew-lead .section-header p { margin: 0; }
@@ -187,7 +198,7 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 .boat-section { padding: 100px 10%; background-color: var(--bg-card); border-bottom: 1px solid #333;}
 .boat-tech-layout { display: flex; gap: 40px; align-items: center; max-width: 1100px; margin: 0 auto; }
 .boat-tech-visual { flex: 1; min-width: 0; }
-.boat-tech-visual .action-clip { box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
+.boat-tech-visual img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid #333; box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
 
 .boat-tech-grid-compact {
   flex: 1;
