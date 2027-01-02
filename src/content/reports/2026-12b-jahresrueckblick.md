@@ -10,14 +10,14 @@ urlSlug: "jahresrueckblick-2026"
 
 Bronze bei der Junioren-WM, Silber bei der Junioren-EM und Platz 14 bei der Europameisterschaft der Senioren: 2026 war unser erstes volles Jahr unter der Segelnummer GER 21. Zeit für einen Rückblick.
 
-**Januar bis April: Auftakt in Spanien.** Bei der [Lanzarote International Regatta](/aktuell/lanzarote-international-regatta/) lagen wir zwischenzeitlich in Führung und wurden am Ende Siebte. Auf Mallorca folgte Platz zehn bei der [MSC Regatta](/aktuell/msc-regatta/), unserer Generalprobe für den World Cup.
+**Januar bis April: Auftakt in Spanien.** Bei der [Lanzarote International Regatta](/aktuell/lanzarote-international-regatta/) lagen wir zwischenzeitlich in Führung und wurden am Ende Siebte. Auf Mallorca folgte Platz zehn bei der [MSC Regatta](/aktuell/msc-regatta/), unserer Generalprobe für die [Princesa Sofía](/aktuell/princesa-sofia-2026/). Dort haben wir die Goldfleet um zwei Punkte verpasst und wurden 27.
 
 <figure>
   <img src="/images/reports/2026/mallorca.jpg" alt="49er GER 21 mit weißem Gennaker vor Mallorca" loading="lazy" />
   <figcaption>Auf unserem Weg in den Hafen am vorletzten Tag der Princesa-Sofía-Regatta vor Mallorca</figcaption>
 </figure>
 
-**Mai: WM in Quiberon.** Vor der französischen Atlantikküste sind wir unter 82 Teams auf Platz 24 gesegelt. Es war eine turbulente Woche in einem sehr starken Feld, aus der wir viel Erfahrung mitgenommen haben.
+**Mai: WM in Quiberon.** Bei der [Weltmeisterschaft](/aktuell/wm-quiberon-2026/) vor der französischen Atlantikküste sind wir unter 82 Teams auf Platz 24 gesegelt. Es war eine turbulente Woche in einem sehr starken Feld, aus der wir viel Erfahrung mitgenommen haben.
 
 <figure>
   <img src="/images/reports/2026/quiberon-ger21.jpg" alt="GER 21 bei der Weltmeisterschaft vor Quiberon" loading="lazy" />
@@ -36,7 +36,7 @@ Bronze bei der Junioren-WM, Silber bei der Junioren-EM und Platz 14 bei der Euro
   <figcaption>Unsere GER 21 bei der Bootstaufe im Juni</figcaption>
 </figure>
 
-**Juni: Heimspiel bei der Kieler Woche.** Regatten an der Ostsee sind für uns etwas Besonderes, und 2026 gab es gleich zwei davon. Den Anfang machte die Kieler Woche, und die wurde zur Geduldsprobe: Es war sehr wenig Wind, und nur wenige Rennen kamen zustande. Wir haben uns darin teilweise schwergetan. Mit Platz 27 unter 90 Booten waren wir unter diesen Bedingungen trotzdem recht zufrieden.
+**Juni: Heimspiel bei der Kieler Woche.** Regatten an der Ostsee sind für uns etwas Besonderes, und 2026 gab es gleich zwei davon. Den Anfang machte die [Kieler Woche](/aktuell/kieler-woche-2026/), und die wurde zur Geduldsprobe: Es war sehr wenig Wind, und nur wenige Rennen kamen zustande. Wir haben uns darin teilweise schwergetan. Mit Platz 27 unter 90 Booten waren wir unter diesen Bedingungen trotzdem recht zufrieden.
 
 <figure>
   <img src="/images/reports/2026/kiel-ger21-ger182.jpg" alt="GER 21 im Training vor Kiel, dahinter die Trainingspartner mit GER 182" loading="lazy" />

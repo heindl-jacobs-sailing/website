@@ -67,17 +67,20 @@ const base = import.meta.env.BASE_URL;
         <a href={`${base}partner/`} class="text-link">Zu den Sponsoring-Paketen →</a>
       </div>
       <a href="#boat-section" class="visual-box">
-        <img src={`${base}images/mission-trapez.jpg`} alt="Heindl und Jacobs im Trapez ihres 49er" loading="lazy" />
+        <img src={`${base}images/mission-gegenlicht.jpg`} alt="Crew im Trapez ihres 49er im Gegenlicht" width="1200" height="1250" loading="lazy" />
         <div class="caption">High-Tech Ausrüstung (Details ansehen)</div>
       </a>
     </div>
   </section>
 
   <section class="crew-section">
-    <div class="section-header center">
-      <span class="pre-title">DIE CREW</span>
-      <h2>SYNERGIE AUF<br />DEM WASSER</h2>
-      <p>Segeln im 49er ist wie Schach bei 40 km/h auf einer instabilen Plattform.</p>
+    <div class="crew-lead">
+      <img class="crew-photo" src={`${base}images/crew-ger21.jpg`} alt="Simon Heindl und Conrad Jacobs flach im Trapez ihres 49er GER 21" width="1200" height="1350" loading="lazy" />
+      <div class="section-header">
+        <span class="pre-title">DIE CREW</span>
+        <h2>SYNERGIE AUF<br />DEM WASSER</h2>
+        <p>Segeln im 49er ist wie Schach bei 40 km/h auf einer instabilen Plattform.</p>
+      </div>
     </div>
     <div class="crew-grid">
       {team.map((member) => (
