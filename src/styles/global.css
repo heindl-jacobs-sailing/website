@@ -174,13 +174,13 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 /* --- KOMPAKTES BOOT-GRID --- */
 .boat-section { padding: 100px 10%; background-color: var(--bg-card); border-bottom: 1px solid #333;}
 .boat-tech-layout { display: flex; gap: 40px; align-items: center; max-width: 1100px; margin: 0 auto; }
-.boat-tech-visual { flex: 1; max-width: 350px; }
-.boat-tech-visual img { width: 100%; border-radius: 8px; border: 1px solid #333; box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
+.boat-tech-visual { flex: 1; min-width: 0; }
+.boat-tech-visual .action-clip { box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
 
 .boat-tech-grid-compact {
-  flex: 2;
+  flex: 1;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 15px;
 }
 
@@ -194,6 +194,7 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
   display: flex;
   align-items: center;
 }
+.tech-card-compact:last-child { grid-column: 1 / -1; }
 .tech-card-compact .t-num-small {
   color: var(--neon-volt);
   font-weight: 900;
@@ -268,8 +269,7 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 
   /* Boots-Layout bricht auf dem Tablet untereinander um */
   .boat-tech-layout { flex-direction: column; align-items: center; }
-  .boat-tech-visual { max-width: 100%; margin-bottom: 20px; }
-  .boat-tech-visual img { max-height: 400px; width: auto; margin: 0 auto; }
+  .boat-tech-visual { width: 100%; max-width: 640px; margin-bottom: 20px; }
 
   /* Grid für Tablet (2 Spalten) */
   .boat-tech-grid-compact { grid-template-columns: repeat(2, 1fr); width: 100%; }
