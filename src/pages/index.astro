@@ -19,7 +19,10 @@ const base = import.meta.env.BASE_URL;
 <BaseLayout title="Startseite">
   <section class="hero-section">
     <div class="hero-bg">
-      <img src={`${base}images/hero.jpg`} alt="Simon Heindl und Conrad Jacobs an Bord ihres 49er" />
+      <picture>
+        <source media="(max-width: 768px)" srcset={`${base}images/hero-handy.jpg`} />
+        <img src={`${base}images/hero.jpg`} alt="Simon Heindl und Conrad Jacobs an Bord ihres 49er" />
+      </picture>
       <div class="hero-overlay"></div>
     </div>
     <div class="hero-content">
@@ -52,7 +55,7 @@ const base = import.meta.env.BASE_URL;
     <div class="intro-grid">
       <div class="intro-text">
         <span class="pre-title">DIE MISSION</span>
-        <h2 class="intro-title">ZWEI FREUNDE,<br />EIN BOOT,<br />EIN ZIEL</h2>
+        <h2 class="intro-title">ZWEI ATHLETEN,<br />EIN SKIFF,<br />EIN ZIEL</h2>
         <p>
           Wir sind Simon und Conrad, U21-Weltmeister und Teil der Nationalmannschaft im 49er. Unser
           großes Ziel sind die Olympischen Spiele 2028 in Los Angeles.
