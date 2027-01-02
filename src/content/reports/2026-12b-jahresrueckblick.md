@@ -20,7 +20,7 @@ Bronze bei der Junioren-WM, Silber bei der Junioren-EM und Platz 14 bei der Euro
 
 **November: Silber in Vilamoura.** Bei der [Junioren-Europameisterschaft](/aktuell/joem-vilamoura/) in Portugal wurden die beiden Vize-Europameister in der U23-Wertung. Keine zwei Wochen später bestätigten sie die Form beim [Portugal Grand Prix](/aktuell/portugal-grand-prix-2026/) mit Platz fünf unter 63 Booten.
 
-**Winter: Training in Cádiz.** In [Südspanien](/aktuell/wintertraining-cadiz-2026/) arbeitet das Team seitdem an Starts, Taktik und Geschwindigkeit für die neue Saison.
+**Dezember: Training in Cádiz.** Zum Jahresabschluss ging es für gut zwei Wochen zum [Wintertraining nach Südspanien](/aktuell/wintertraining-cadiz-2026/), um an Starts, Taktik und Strategie für die neue Saison zu arbeiten.
 
 2027 geht es um viel: Die Europameisterschaft und die Qualifikation für die Olympischen Spiele 2028 in Los Angeles stehen an.
 
