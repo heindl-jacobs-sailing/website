@@ -101,11 +101,9 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
   .clip-section { padding: 70px 6%; }
   .clip-section .action-clip { aspect-ratio: 4 / 5; }
 }
-.crew-lead { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 40px; }
-.crew-lead .section-header { margin-bottom: 0; }
-.crew-lead .section-header p { margin: 0; }
-.crew-photo { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #333; }
-.crew-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.crew-section .section-header { margin-bottom: 40px; }
+.crew-section .section-header p { text-wrap: balance; }
+.crew-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; max-width: 1200px; margin: 0 auto; }
 .crew-card {
   display: block;
   width: 100%;
@@ -122,7 +120,7 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
   transition: transform 0.3s ease, border-color 0.3s ease;
 }
 .crew-card:hover { transform: translateY(-5px); border-color: var(--neon-volt); box-shadow: 0 10px 30px rgba(204, 255, 0, 0.1); }
-.crew-img { width: 100%; height: 350px; background-size: cover; background-position: center 10%; }
+.crew-img { width: 100%; aspect-ratio: 1 / 1; background-size: cover; background-position: center top; }
 .crew-info { padding: 40px; position: relative; }
 .crew-credit { position: absolute; top: 8px; right: 12px; color: #888; font-size: 0.65rem; }
 .crew-info h3 { font-size: 1.8rem; margin-bottom: 5px; }
@@ -259,16 +257,15 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
     padding-right: 5% !important;
   }
   .hero-content h1 { font-size: 3.5rem; }
-  .intro-grid, .crew-grid { grid-template-columns: 1fr; gap: 40px; }
-  .crew-lead { grid-template-columns: 1fr; gap: 30px; }
-  .crew-lead .section-header { order: -1; text-align: center; }
-  .crew-lead .section-header p { margin: 0 auto; }
+  .intro-grid { grid-template-columns: 1fr; gap: 40px; }
+  .crew-grid { gap: 24px; }
   .hero-scroll-indicator { left: 5%; }
   .tl-preview-grid { grid-template-columns: 1fr; }
 }
 
 /* --- RESPONSIVE (Handy) --- */
 @media (max-width: 768px) {
+  .crew-grid { grid-template-columns: 1fr; gap: 40px; }
   /* Bild nur oben, damit der Titel keine Gesichter verdeckt */
   .hero-bg img { height: 62%; object-position: 72% center; }
   .hero-overlay { background: linear-gradient(180deg, rgba(18,18,18,0.1) 0%, rgba(18,18,18,0.2) 25%, rgba(18,18,18,0.7) 42%, rgb(18,18,18) 61%); }
