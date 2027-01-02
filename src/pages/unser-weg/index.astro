@@ -40,7 +40,7 @@ const items = stations.map((station, index) => ({
 >
   <section class="way-hero">
     <div class="way-hero-img">
-      <img src={`${base}images/weg/titel.jpg`} alt="Simon Heindl und Conrad Jacobs als Silhouetten auf ihrem 49er GER 21" />
+      <img src={`${base}images/weg/titel.jpg`} alt="Simon Heindl und Conrad Jacobs im Trapez ihres 49er GER 21 unter Gennaker" />
     </div>
     <div class="way-hero-text">
       <h1>Unser <span class="neon-text">Weg</span></h1>
@@ -165,9 +165,9 @@ const items = stations.map((station, index) => ({
 </script>
 
 <style>
-  .way-hero { position: relative; min-height: min(72vh, 680px); display: flex; align-items: center; padding: 60px 10%; overflow: hidden; }
-  .way-hero-img { position: absolute; inset: 0 0 0 auto; width: 62%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 45%); mask-image: linear-gradient(90deg, transparent, #000 45%); }
-  .way-hero-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 70%; }
+  .way-hero { position: relative; min-height: min(78vh, 860px); display: flex; align-items: center; padding: 60px 10%; overflow: hidden; }
+  .way-hero-img { position: absolute; inset: 0 0 0 auto; height: 100%; aspect-ratio: 1; max-width: 62%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 45%); mask-image: linear-gradient(90deg, transparent, #000 45%); }
+  .way-hero-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
   .way-hero-text { position: relative; z-index: 1; max-width: 430px; }
   .way-hero h1 { font-size: 5rem; font-weight: 900; line-height: 0.95; margin-bottom: 24px; }
   .way-hero p { margin: 0; font-size: 1.2rem; color: #d0d0d0; }
@@ -244,9 +244,9 @@ const items = stations.map((station, index) => ({
   }
 
   @media (max-width: 768px) {
-    .way-hero { min-height: 560px; align-items: flex-end; padding-top: 0; padding-bottom: 36px; }
-    .way-hero-img { inset: 0 0 auto 0; width: 100%; height: 420px; -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent); mask-image: linear-gradient(180deg, #000 55%, transparent); }
-    .way-hero-img img { object-position: 80% center; }
+    .way-hero { min-height: 0; padding-top: calc(100vw + 4px); padding-bottom: 36px; }
+    .way-hero-img { inset: 0 0 auto 0; width: 100%; max-width: none; height: auto; aspect-ratio: 1; -webkit-mask-image: linear-gradient(180deg, #000 86%, transparent); mask-image: linear-gradient(180deg, #000 86%, transparent); }
+    .way-hero-img img { object-position: right bottom; }
     .way-chapters { padding-top: 32px; padding-bottom: 32px; gap: 18px; flex-direction: column; }
     .way-chapters a { display: flex; align-items: baseline; gap: 16px; text-align: left; }
     .way-chapters .t-num { font-size: 1.8rem; margin: 0; }
