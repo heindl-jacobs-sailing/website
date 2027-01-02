@@ -38,14 +38,14 @@ Bronze bei der Junioren-WM, Silber bei der Junioren-EM und Platz 14 bei der Euro
 
 **Juni: Heimspiel bei der Kieler Woche.** Regatten an der Ostsee sind für Heindl und Jacobs etwas Besonderes, und 2026 gab es gleich zwei davon. Den Anfang machte die Kieler Woche, und die wurde zur Geduldsprobe: Es war sehr wenig Wind, und nur wenige Rennen kamen zustande. Die beiden taten sich darin teilweise schwer. Mit Platz 27 unter 90 Booten waren sie unter diesen Bedingungen trotzdem recht zufrieden.
 
-**Juli: Europameisterschaft in Eckernförde.** Zwei Wochen später folgte das zweite Heimspiel, die [EM der Senioren](/aktuell/em-eckernfoerde/). Sie begann mit richtig viel Wind und endete in den letzten Tagen bei Leichtwind, es war also fast alles dabei. Genau da konnten Heindl und Jacobs zum ersten Mal richtig zeigen, was sie sich im ganzen halben Jahr davor erarbeitet hatten, und segelten vorne um die Top 10 mit. Am Ende standen unter 93 Booten Platz 14 der offenen Wertung und Platz zehn der Europa-Wertung. Entsprechend groß war die Freude im Team.
-
 <figure>
-  <img src="/images/reports/2026/em-eckernfoerde.jpg" alt="Heindl und Jacobs im Trapez bei der Europameisterschaft vor Eckernförde" loading="lazy" />
-  <figcaption>Viel Wind zu Beginn der EM vor Eckernförde. Foto: Niklas Mattes / NIMANET Marketing</figcaption>
+  <img src="/images/reports/2026/kiel-ger21-ger182.jpg" alt="GER 21 im Training vor Kiel, dahinter die Trainingspartner mit GER 182" loading="lazy" />
+  <figcaption>Training vor Kiel im Juni, kurz vor der Kieler Woche: GER 21 und dahinter GER 182 mit Kjell Haschen und Iven Anton Fromm</figcaption>
 </figure>
 
-**Juli: Bronze in Medemblik.** Bei der [Junioren-Weltmeisterschaft](/aktuell/jwm-medemblick/) in den Niederlanden holten Heindl und Jacobs unter 53 Teams die Bronzemedaille. Direkt vor ihnen wurden ihre Trainingspartner Kjell Haschen und Iven Anton Fromm Vize-Weltmeister. Dass eine Trainingsgruppe aus nur zwei Booten gemeinsam auf dem Podium steht, war für alle vier ein ganz besonderer Moment. Danke an Kjell und Iven für das gemeinsame Training!
+**Juli: Europameisterschaft in Eckernförde.** Zwei Wochen später folgte das zweite Heimspiel, die [EM der Senioren](/aktuell/em-eckernfoerde/). Sie begann mit richtig viel Wind und endete in den letzten Tagen bei Leichtwind, es war also fast alles dabei. Genau da konnten Heindl und Jacobs zum ersten Mal richtig zeigen, was sie sich im ganzen halben Jahr davor erarbeitet hatten, und segelten vorne um die Top 10 mit. Am Ende standen unter 93 Booten Platz 14 der offenen Wertung und Platz zehn der Europa-Wertung. Entsprechend groß war die Freude im Team.
+
+**Juli: Bronze in Medemblik.** Bei der [Junioren-Weltmeisterschaft](/aktuell/jwm-medemblick/) in den Niederlanden holten Heindl und Jacobs unter 53 Teams die Bronzemedaille. Silber ging an ihre Trainingspartner Kjell Haschen und Iven Anton Fromm. Zusammen als Trainingsgruppe auf diesem Podium stehen zu können, war für alle vier ein ganz besonderer Moment. Danke an Kjell und Iven für die gemeinsame Zeit auf dem Wasser!
 
 <figure>
   <img src="/images/reports/2026/medemblik-team.jpg" alt="Gruppenfoto nach der Siegerehrung der Junioren-WM" loading="lazy" />
