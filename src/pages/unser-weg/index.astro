@@ -1,0 +1,242 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const base = import.meta.env.BASE_URL;
+const withBase = (path: string) => `${base}${path.replace(/^\//, '')}`;
+
+const all = (await getCollection('timeline')).sort((a, b) => a.data.order - b.data.order);
+const stations = all.filter((s) => !s.data.outlook);
+const outlook = all.filter((s) => s.data.outlook);
+
+// Links erscheinen erst, wenn der Bericht wirklich online ist.
+const reportSlugs = new Set((await getCollection('reports')).map((r) => r.data.urlSlug));
+const reportUrl = (slug?: string) => (slug && reportSlugs.has(slug) ? `${base}aktuell/${slug}/` : undefined);
+
+const firstFuture = stations.findIndex((s) => s.data.future);
+const items = stations.map((station, index) => ({
+  ...station.data,
+  slug: station.slug,
+  body: station.body,
+  flip: index % 2 === 1,
+  newChapter: index === 0 || stations[index - 1].data.chapter !== station.data.chapter,
+  showNow: index === firstFuture,
+  links: [
+    { url: reportUrl(station.data.report), label: station.data.reportLabel },
+    { url: reportUrl(station.data.report2), label: station.data.report2Label },
+  ].filter((l) => l.url),
+}));
+---
+
+<BaseLayout
+  title="Unser Weg"
+  description="Vom Sportinternat in Kiel bis zu den Olympischen Spielen 2028 in Los Angeles: der Weg von Simon Heindl und Conrad Jacobs im 49er."
+>
+  <section class="way-hero">
+    <img src={`${base}images/reports/2026/mallorca.jpg`} alt="GER 21 mit weißem Gennaker vor Mallorca" />
+    <div class="way-hero-text">
+      <h1>Unser Weg</h1>
+      <p>Vom Sportinternat in Kiel bis nach Los Angeles. Hier erzählen wir Euch, wie alles angefangen hat und wohin wir wollen.</p>
+    </div>
+  </section>
+
+  <section class="way">
+    <div class="way-track" id="way-track">
+      <div class="way-line" aria-hidden="true"><div class="way-fill" id="way-fill"></div></div>
+
+      {items.map((s) => (
+        <>
+          {s.newChapter && <h2 class="way-chapter"><span>{s.chapter}</span></h2>}
+          {s.showNow && <div class="way-now"><span>Jetzt</span></div>}
+          <article class:list={['way-station', { flip: s.flip, olympic: s.olympic }]} id={s.slug}>
+            <span class="way-dot" aria-hidden="true"></span>
+            <figure class="way-media">
+              {s.image ? (
+                <img src={withBase(s.image)} alt={s.imageAlt ?? ''} style={s.imagePosition && `object-position: ${s.imagePosition}`} loading="lazy" />
+              ) : (
+                <div class="way-sign" aria-hidden="true">
+                  <svg viewBox="0 0 400 300" preserveAspectRatio="xMaxYMax slice">
+                    <path d="M262 24 L262 262 L150 262 C196 200 238 120 262 24Z" />
+                    <path d="M276 60 L276 262 L352 262 C338 190 312 120 276 60Z" />
+                    <path d="M240 276 L376 276" />
+                  </svg>
+                  <strong>{s.sign}</strong>
+                  {s.signNote && <span>{s.signNote}</span>}
+                </div>
+              )}
+              {s.image && s.imageCaption && <figcaption>{s.imageCaption}</figcaption>}
+            </figure>
+            <div class="way-text">
+              <span class="way-date">{s.date}</span>
+              <h3>{s.title}</h3>
+              <p>{s.body}</p>
+              {s.links.length > 0 && (
+                <p class="way-links">
+                  {s.links.map((l) => <a class="text-link" href={l.url}>{l.label} →</a>)}
+                </p>
+              )}
+              {s.also.length > 0 && (
+                <div class="way-also">
+                  <h4>Danach</h4>
+                  <ul>
+                    {s.also.map((a) => (
+                      <li>
+                        <span>{a.date}</span>
+                        {reportUrl(a.report) ? <a href={reportUrl(a.report)}>{a.text}</a> : a.text}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </article>
+        </>
+      ))}
+    </div>
+
+    {outlook.map((s) => (
+      <div class="way-outlook" id={s.slug}>
+        <h3>{s.data.title}</h3>
+        <p>{s.body}</p>
+      </div>
+    ))}
+
+    <div class="way-end">
+      <h2>Kommt mit auf die Reise</h2>
+      <div class="way-end-btns">
+        <a class="btn-main" href={`${base}aktuell/`}>Neues vom Team</a>
+        <a class="btn-outline" href={`${base}partner/`}>Partner werden</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  // Die Linie füllt sich bis zur Bildschirmmitte, erreichte Stationen leuchten auf.
+  const track = document.getElementById('way-track');
+  const fill = document.getElementById('way-fill');
+  if (track && fill) {
+    const stations = [...track.querySelectorAll<HTMLElement>('.way-station')];
+    let queued = false;
+    const update = () => {
+      queued = false;
+      const middle = window.innerHeight * 0.55;
+      const line = (fill.parentElement as HTMLElement).getBoundingClientRect();
+      const done = Math.min(1, Math.max(0, (middle - line.top) / line.height));
+      fill.style.transform = `scaleY(${done})`;
+      stations.forEach((s) => {
+        const dot = s.querySelector('.way-dot')!.getBoundingClientRect();
+        s.classList.toggle('reached', dot.top <= middle);
+      });
+    };
+    const queue = () => {
+      if (!queued) {
+        queued = true;
+        requestAnimationFrame(update);
+      }
+    };
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    window.addEventListener('load', queue);
+    update();
+  }
+</script>
+
+<style>
+  .way-hero { position: relative; height: 62vh; min-height: 420px; display: flex; align-items: flex-end; padding: 0 10% 56px; }
+  .way-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 62%; }
+  .way-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18, 18, 18, 0) 25%, rgba(18, 18, 18, 0.75) 68%, var(--bg-dark) 100%); }
+  .way-hero-text { position: relative; z-index: 1; max-width: 640px; }
+  .way-hero h1 { font-size: 4.5rem; font-weight: 900; line-height: 1; margin-bottom: 16px; }
+  .way-hero p { margin: 0; font-size: 1.15rem; color: #e2e2e2; }
+
+  .way { padding: 40px 10% 100px; }
+  .way-track { position: relative; max-width: 1160px; margin: 0 auto; --line-x: 50%; }
+  .way-line { position: absolute; top: 30px; bottom: 0; left: var(--line-x); width: 4px; margin-left: -2px; border-radius: 2px; background: #333; overflow: hidden; }
+  .way-fill { width: 100%; height: 100%; background: var(--neon-volt); transform: scaleY(0); transform-origin: top; }
+
+  .way-chapter { position: relative; text-align: center; font-size: 2.2rem; line-height: 1.15; margin: 40px 0 70px; }
+  .way-chapter:first-of-type { margin-top: 0; }
+  .way-chapter span { display: inline-block; background: var(--bg-dark); padding: 14px 24px; }
+
+  .way-station { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 120px; align-items: center; margin-bottom: 110px; scroll-margin-top: 60px; }
+  .way-station.flip .way-media { order: 2; }
+  .way-dot { position: absolute; left: var(--line-x); top: 50%; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%; background: var(--bg-dark); border: 4px solid #555; transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease; }
+  .reached .way-dot { border-color: var(--neon-volt); background: var(--neon-volt); box-shadow: 0 0 18px rgba(204, 255, 0, 0.5); }
+
+  .way-media { margin: 0; min-width: 0; }
+  .way-media img, .way-sign { display: block; width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; object-fit: cover; }
+  .way-media figcaption { margin-top: 10px; font-size: 0.8rem; line-height: 1.4; color: var(--text-gray); }
+
+  .way-sign { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 30px; background: linear-gradient(150deg, #2b2b2e 0%, var(--bg-card) 70%); }
+  .way-sign svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: #47474b; stroke-width: 2; -webkit-mask-image: linear-gradient(90deg, transparent 52%, #000 78%); mask-image: linear-gradient(90deg, transparent 52%, #000 78%); }
+  .way-sign strong { position: relative; font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: clamp(2.6rem, 5.4vw, 4.6rem); line-height: 1; text-transform: uppercase; }
+  .way-sign span { position: relative; margin-top: 10px; color: var(--text-gray); font-weight: 600; }
+
+  .way-text { min-width: 0; }
+  .way-date { color: var(--neon-volt); font-family: 'Montserrat', sans-serif; font-weight: 800; }
+  .way-text h3 { font-size: 1.8rem; line-height: 1.15; margin: 8px 0 14px; text-transform: none; text-wrap: balance; }
+  .way-text p { margin: 0; color: #d0d0d0; font-size: 1.05rem; }
+  .way-text .way-links { display: flex; flex-wrap: wrap; gap: 14px 28px; margin-top: 22px; }
+
+  .way-also { margin-top: 28px; padding-top: 18px; border-top: 1px solid #333; }
+  .way-also h4 { font-size: 0.95rem; text-transform: none; margin-bottom: 8px; }
+  .way-also ul { list-style: none; margin: 0; padding: 0; font-size: 0.95rem; color: #d0d0d0; }
+  .way-also li { padding: 5px 0; line-height: 1.45; }
+  .way-also li span { display: block; font-size: 0.8rem; color: var(--text-gray); }
+  .way-also a { color: inherit; text-decoration-color: var(--neon-volt); text-underline-offset: 4px; }
+  .way-also a:hover { color: var(--neon-volt); }
+
+  .way-now { position: relative; text-align: center; margin: 0 0 90px; }
+  .way-now span { display: inline-block; padding: 10px 30px; border-radius: 30px; background: var(--neon-volt); color: var(--bg-dark); font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.1rem; box-shadow: 0 0 0 10px var(--bg-dark); }
+
+  /* Ziel: LA 2028 als großes Bild am Ende der Linie */
+  .way-station.olympic { display: block; margin-bottom: 0; }
+  .olympic .way-dot { top: -11px; z-index: 1; }
+  .olympic .way-media img { aspect-ratio: 16 / 8; object-position: center 60%; }
+  .olympic .way-media::after { content: ''; position: absolute; inset: 0; border-radius: 12px; background: linear-gradient(180deg, rgba(18, 18, 18, 0) 20%, rgba(18, 18, 18, 0.88) 100%); }
+  .olympic .way-text { position: absolute; z-index: 1; left: 48px; right: 48px; bottom: 40px; max-width: 620px; }
+  .olympic .way-text h3 { font-size: 3.6rem; font-weight: 900; line-height: 1; }
+  .olympic .way-text p { color: #f0f0f0; }
+
+  /* Ausblick: die Linie läuft dezent gestrichelt weiter */
+  .way-outlook { max-width: 520px; margin: 0 auto; text-align: center; }
+  .way-outlook::before { content: ''; display: block; height: 90px; width: 0; margin: 0 auto 22px; border-left: 4px dotted #666; }
+  .way-outlook h3 { font-size: 1.4rem; text-transform: none; margin-bottom: 10px; }
+  .way-outlook p { margin: 0; color: #d0d0d0; }
+
+  .way-end { text-align: center; margin-top: 90px; }
+  .way-end h2 { text-wrap: balance; font-size: 2.2rem; line-height: 1.15; margin-bottom: 30px; }
+  .way-end-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+
+  @media (max-width: 1100px) {
+    .way-station { gap: 80px; }
+    .way { padding-left: 5%; padding-right: 5%; }
+    .way-hero { padding-left: 5%; padding-right: 5%; }
+  }
+
+  @media (max-width: 768px) {
+    .way-hero { height: 56vh; min-height: 380px; padding-bottom: 32px; }
+    .way-hero h1 { font-size: 2.8rem; }
+    .way-hero p { font-size: 1rem; }
+    .way-track { --line-x: 9px; padding-left: 36px; }
+    .way-chapter { text-align: left; font-size: 1.6rem; margin: 20px 0 32px; }
+    .way-chapter span { padding: 0; }
+    .way-station { display: block; margin-bottom: 64px; }
+    .way-station:not(.olympic) .way-text { margin-top: 20px; }
+    .way-dot { top: 24px; }
+    .way-station .way-dot { left: -27px; }
+    .way-text h3 { font-size: 1.45rem; }
+    .way-text p { font-size: 1rem; }
+    .way-now { text-align: left; margin-bottom: 48px; }
+    .way-now span { margin-left: -36px; box-shadow: 0 10px 0 var(--bg-dark), 0 -10px 0 var(--bg-dark); }
+    .olympic .way-dot { top: 24px; }
+    .olympic .way-media img { aspect-ratio: 3 / 4; object-position: 72% center; }
+    .olympic .way-text { left: 20px; right: 20px; bottom: 24px; }
+    .olympic .way-text h3 { font-size: 2.1rem; }
+    .way-outlook { text-align: left; padding-left: 36px; }
+    .way-outlook::before { height: 64px; margin: 0 0 18px -29px; }
+    .way-outlook h3 { font-size: 1.25rem; }
+    .way-end h2 { font-size: 1.7rem; }
+  }
+</style>

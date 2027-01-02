@@ -3,13 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ActionClip from '../components/ActionClip.astro';
 import { getCollection } from 'astro:content';
 
-const timelineAll = (await getCollection('timeline')).sort((a, b) => a.data.order - b.data.order);
-// Preview: die 3 zentralen Punkte (Gründung-Highlight, aktueller Stand, großes Ziel)
-const preview = [
-  timelineAll.find((e) => e.data.order === 7), // Bestes U23-Team der WM - Oktober 2025
-  timelineAll.find((e) => e.data.order === 9), // WM Quiberon - Mai 2026 (JETZT)
-  timelineAll.find((e) => e.data.order === 13), // LA 2028
-].filter(Boolean);
+// Vorschau: Stationen mit "home: true" in src/content/timeline/
+const preview = (await getCollection('timeline', (e) => e.data.home)).sort((a, b) => a.data.order - b.data.order);
 
 const team = (await getCollection('team')).sort((a, b) => a.data.order - b.data.order);
 const sponsors = (await getCollection('sponsors')).sort((a, b) => a.data.order - b.data.order);
@@ -30,7 +25,7 @@ const base = import.meta.env.BASE_URL;
       <h1>HEINDL &amp;<br /><span class="neon-text">JACOBS</span></h1>
       <p class="hero-lead">Zwei Athleten. Ein Skiff. Die Mission: Olympische Spiele LA 2028.</p>
       <div class="hero-btns">
-        <a href={`${base}road-to-gold/`} class="btn-main">Kampagne entdecken</a>
+        <a href={`${base}unser-weg/`} class="btn-main">Kampagne entdecken</a>
         <a href={`${base}partner/`} class="btn-outline">Partner werden</a>
       </div>
     </div>
@@ -127,21 +122,21 @@ const base = import.meta.env.BASE_URL;
   <section class="timeline-preview">
     <div class="section-header center">
       <span class="pre-title">MEILENSTEINE</span>
-      <h2>UNSER WEG<br />ZUR WELTSPITZE</h2>
+      <h2>UNSER WEG<br />NACH LA</h2>
     </div>
     <div class="tl-preview-grid">
       {preview.map((entry) => (
         <a
-          href={`${base}road-to-gold/`}
-          class={`tl-preview-card ${entry!.data.highlight ? 'highlight-card' : ''} ${entry!.data.future ? 'future-card' : ''}`}
+          href={`${base}unser-weg/#${entry.slug}`}
+          class={`tl-preview-card ${entry.data.future ? 'future-card' : ''}`}
         >
-          <span class={`tl-date ${entry!.data.olympic ? 'is-olympic' : ''}`}>{entry!.data.date}</span>
-          <h4>{entry!.data.title}</h4>
+          <span class={`tl-date ${entry.data.olympic ? 'is-olympic' : ''}`}>{entry.data.date}</span>
+          <h4>{entry.data.title}</h4>
         </a>
       ))}
     </div>
     <div class="center-btn" style="margin-top: 40px; text-align: center;">
-      <a href={`${base}road-to-gold/`} class="btn-outline">Komplette Timeline ansehen</a>
+      <a href={`${base}unser-weg/`} class="btn-outline">Unseren ganzen Weg ansehen</a>
     </div>
   </section>
 

@@ -1,15 +1,32 @@
 import { defineCollection, z } from 'astro:content';
 
+// Stationen der Seite „Unser Weg“.
+// Foto nachtragen: Datei nach public/images/weg/ legen und hier image + imageAlt setzen.
+// Ohne image erscheint automatisch eine gestaltete Karte mit „sign“.
 const timeline = defineCollection({
   type: 'content',
   schema: z.object({
-    date: z.string(), // Anzeige-Text, z.B. "OKTOBER 2025" oder "2028 LOS ANGELES"
-    order: z.number(), // absteigend sortiert, größere Zahl = weiter in der Zukunft
+    date: z.string(), // Anzeige-Text, z.B. "Oktober 2025"
+    chapter: z.string(), // Kapitel-Überschrift; gleiche Schreibweise = gleiches Kapitel
+    order: z.number(), // aufsteigend, größere Zahl = weiter in der Zukunft
     title: z.string(),
-    subtitle: z.string().optional(),
-    highlight: z.boolean().default(false), // aktueller Punkt ("JETZT")
+    sign: z.string(), // großes Wort auf der Karte, solange es kein Foto gibt
+    signNote: z.string().optional(),
+    image: z.string().optional(), // Pfad unter /public/
+    imageAlt: z.string().optional(),
+    imageCaption: z.string().optional(), // Bildzeile, auch für "Foto: ..."
+    imagePosition: z.string().optional(), // Bildausschnitt, z.B. "center 30%"
+    report: z.string().optional(), // urlSlug des Berichts; erscheint erst, wenn es ihn gibt
+    reportLabel: z.string().default('Zum Bericht'),
+    report2: z.string().optional(),
+    report2Label: z.string().default('Zum Bericht'),
+    also: z
+      .array(z.object({ date: z.string(), text: z.string(), report: z.string().optional() }))
+      .default([]), // kleine Meilensteine nach dieser Station
+    home: z.boolean().default(false), // auch auf der Startseite zeigen
     future: z.boolean().default(false), // liegt noch in der Zukunft
     olympic: z.boolean().default(false), // Olympische Spiele -> Sonder-Badge
+    outlook: z.boolean().default(false), // kleiner Ausblick nach dem Ende der Linie
   }),
 });
 
