@@ -10,7 +10,7 @@ urlSlug: "jahresrueckblick-2026"
 
 Bronze bei der Junioren-WM, Silber bei der Junioren-EM und Platz 14 bei der Europameisterschaft der Senioren: 2026 war unser erstes volles Jahr unter der Segelnummer GER 21. Zeit für einen Rückblick.
 
-**Januar bis April: Auftakt in Spanien.** Bei der [Lanzarote International Regatta](/aktuell/lanzarote-international-regatta/) lagen wir zwischenzeitlich in Führung und wurden am Ende Siebte. Auf Mallorca folgte Platz zehn bei der [MSC Regatta](/aktuell/msc-regatta/), unserer Generalprobe für den World Cup.
+**Januar bis April: Auftakt in Spanien.** Bei der [Lanzarote International Regatta](/aktuell/lanzarote-international-regatta/) lagen wir zwischenzeitlich in Führung und wurden am Ende Siebte. Auf Mallorca folgte Platz zehn bei der [MSC Regatta](/aktuell/msc-regatta/), unserer Generalprobe für die [Princesa Sofía](/aktuell/princesa-sofia-2026/). Dort haben wir die Goldfleet um zwei Punkte verpasst und wurden 27.
 
 <figure>
   <img src="/images/reports/2026/mallorca.jpg" alt="49er GER 21 mit weißem Gennaker vor Mallorca" loading="lazy" />
