@@ -33,7 +33,7 @@ Silber ging an unsere Trainingspartner Kjell Haschen und Iven Anton Fromm. Zusam
 
 Für uns ist Bronze Bestätigung und Ansporn zugleich. Was wir in Medemblik gelernt haben, nehmen wir mit ins Training, und unser Blick geht jetzt immer stärker auf die Aufgaben bei den Senioren.
 
-Danke an unser Trainer- und Betreuungsteam und an alle Partner, Förderer und Unterstützer, die das möglich gemacht haben!
+Danke an unseren Trainer Max und an alle Partner, Förderer und Unterstützer, die das möglich gemacht haben!
 
 *Simon Heindl & Conrad Jacobs*
 

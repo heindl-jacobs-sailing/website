@@ -18,6 +18,6 @@ Mindestens genauso wichtig war für uns, was wir gelernt haben. Wir haben gesehe
 
 Mit diesem Ergebnis und einer Portion Selbstvertrauen gehen wir in die nächsten Regatten.
 
-Danke an unser Trainer- und Betreuungsteam und an alle Partner, Förderer und Unterstützer!
+Danke an unseren Trainer und an alle Partner, Förderer und Unterstützer!
 
 *Simon Heindl & Conrad Jacobs*

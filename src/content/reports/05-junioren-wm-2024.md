@@ -16,7 +16,7 @@ Dahinter stecken unzählige Stunden auf dem Wasser, viel Athletiktraining und ei
 
 Diese Platzierungen bedeuten uns unglaublich viel. Sie sind eine große Bestätigung für die Arbeit der vergangenen Monate und Jahre. Besonders wertvoll ist für uns die Erfahrung, dass wir uns bei einer Weltmeisterschaft auch unter Druck behaupten können.
 
-Danke an unser Trainer- und Betreuungsteam, an unsere Familien und Freunde und an alle Förderer, die uns seit Jahren begleiten. Ohne Euch wären wir nicht so weit gekommen!
+Danke an unseren Trainer, an unsere Familien und Freunde und an alle Förderer, die uns seit Jahren begleiten. Ohne Euch wären wir nicht so weit gekommen!
 
 Für uns ist die WM ein Meilenstein, aber kein Endpunkt. Wir wollen uns Schritt für Schritt auf höchstem Niveau im 49er etablieren und Deutschland auch bei den nächsten großen Regatten vertreten.
 

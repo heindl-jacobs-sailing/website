@@ -18,7 +18,7 @@ Platz zehn in Europa ist für uns ein wichtiges Zeichen im direkten Vergleich mi
 
 Die EM hat uns gezeigt, wo wir stehen, und uns viel für die nächsten Schritte mitgegeben, technisch wie taktisch.
 
-Danke an unser Trainer- und Betreuungsteam, an alle, die uns vor Ort angefeuert haben, und an unsere Partner, Förderer und Unterstützer!
+Danke an unseren Trainer Max, an alle, die uns vor Ort angefeuert haben, und an unsere Partner, Förderer und Unterstützer!
 
 *Simon Heindl & Conrad Jacobs*
 

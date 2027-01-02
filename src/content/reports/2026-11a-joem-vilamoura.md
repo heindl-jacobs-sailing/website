@@ -18,7 +18,7 @@ Gold ging an Lorenzo Pezzilli und Tobia Torroni aus Italien, die über die ganze
 
 Nach Bronze bei der [Junioren-WM in Medemblik](/aktuell/jwm-medemblick/) im Sommer standen wir damit 2026 zum zweiten Mal auf dem Podium einer internationalen Meisterschaft. Mit diesem Gefühl gehen wir in die Wintervorbereitung auf 2027, wenn die Qualifikation für Los Angeles 2028 beginnt.
 
-Danke an unser Trainer- und Betreuungsteam und an alle Partner, Förderer und Unterstützer, die diese Saison möglich gemacht haben!
+Danke an unseren Trainer Max und an alle Partner, Förderer und Unterstützer, die diese Saison möglich gemacht haben!
 
 *Simon Heindl & Conrad Jacobs*
 
