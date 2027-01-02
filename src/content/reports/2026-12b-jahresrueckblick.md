@@ -45,6 +45,16 @@ Bronze bei der Junioren-WM, Silber bei der Junioren-EM und Platz 14 bei der Euro
 
 **Juli: Europameisterschaft in Eckernförde.** Zwei Wochen später folgte das zweite Heimspiel, die [EM der Senioren](/aktuell/em-eckernfoerde/). Sie begann mit richtig viel Wind und endete in den letzten Tagen bei Leichtwind, es war also fast alles dabei. Genau da konnten Heindl und Jacobs zum ersten Mal richtig zeigen, was sie sich im ganzen halben Jahr davor erarbeitet hatten, und segelten vorne um die Top 10 mit. Am Ende standen unter 93 Booten Platz 14 der offenen Wertung und Platz zehn der Europa-Wertung. Entsprechend groß war die Freude im Team.
 
+<figure>
+  <img src="/images/reports/2026/em-starkwind.jpg" alt="Heindl und Jacobs bei viel Wind an der Tonne vor Eckernförde" loading="lazy" />
+  <figcaption>Viel Wind am ersten Tag der EM vor Eckernförde. Foto: Niklas Mattes / NIMANET Marketing</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/reports/2026/em-leichtwind.jpg" alt="49er mit orangem Gennaker bei Leichtwind vor Eckernförde" loading="lazy" />
+  <figcaption>Ganz andere Bedingungen vier Tage später: Leichtwind vor Eckernförde. Foto: Niklas Mattes / NIMANET Marketing</figcaption>
+</figure>
+
 **Juli: Bronze in Medemblik.** Bei der [Junioren-Weltmeisterschaft](/aktuell/jwm-medemblick/) in den Niederlanden holten Heindl und Jacobs unter 53 Teams die Bronzemedaille. Silber ging an ihre Trainingspartner Kjell Haschen und Iven Anton Fromm. Zusammen als Trainingsgruppe auf diesem Podium stehen zu können, war für alle vier ein ganz besonderer Moment. Danke an Kjell und Iven für die gemeinsame Zeit auf dem Wasser!
 
 <figure>
