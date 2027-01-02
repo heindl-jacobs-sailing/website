@@ -275,6 +275,9 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 
 /* --- RESPONSIVE (Handy) --- */
 @media (max-width: 768px) {
+  /* Bild nur oben, damit der Titel keine Gesichter verdeckt */
+  .hero-bg img { height: 62%; object-position: 72% center; }
+  .hero-overlay { background: linear-gradient(180deg, rgba(18,18,18,0.1) 0%, rgba(18,18,18,0.2) 25%, rgba(18,18,18,0.7) 42%, rgb(18,18,18) 61%); }
   .hero-content h1 { font-size: 2.8rem; }
   .intro-text h2, .section-header h2, .cta-inner h2 { font-size: 2.2rem; }
   .hero-btns { flex-direction: column; width: 100%; }

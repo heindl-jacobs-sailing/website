@@ -13,6 +13,15 @@ const base = import.meta.env.BASE_URL;
       <h2>INVESTIEREN SIE IN<br />OLYMPISCHE SPITZENLEISTUNG</h2>
     </div>
 
+    <figure class="partner-photo">
+      <img
+        src={`${base}images/partner-crew.jpg`}
+        alt="Simon Heindl und Conrad Jacobs im Trapez an Bord ihres 49er"
+        width="1600"
+        height="933"
+      />
+    </figure>
+
     <div class="budget-box">
       <h3>DER PREIS FÜR OLYMPISCHES GOLD</h3>
       <p>
@@ -163,6 +172,15 @@ const base = import.meta.env.BASE_URL;
 </BaseLayout>
 
 <style>
+  .partner-photo { max-width: 1000px; margin: 0 auto; }
+  .partner-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #333;
+    border-radius: 8px;
+  }
+
   .budget-box {
     max-width: 800px;
     margin: 60px auto 0;
