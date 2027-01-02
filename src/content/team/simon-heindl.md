@@ -2,6 +2,7 @@
 name: "Simon Heindl"
 role: "Steuermann / Sportsoldat"
 photo: "/images/team/simon-heindl.jpg"
+photoCredit: "Felix Diemer"
 order: 1
 height: "1,84 m"
 sailingSince: "Seit dem 6. Lebensjahr"

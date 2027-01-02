@@ -2,6 +2,7 @@
 name: "Conrad Jacobs"
 role: "Vorschoter / Sportsoldat"
 photo: "/images/team/conrad-jacobs.jpg"
+photoCredit: "Felix Diemer"
 order: 2
 height: "1,86 m"
 sailingSince: "Seit dem 12. Lebensjahr"

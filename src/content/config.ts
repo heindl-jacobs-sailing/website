@@ -29,6 +29,7 @@ const team = defineCollection({
     name: z.string(),
     role: z.string(),
     photo: z.string(),
+    photoCredit: z.string().optional(),
     order: z.number().default(0),
     height: z.string().optional(), // z.B. "1,86 m"
     weight: z.string().optional(), // z.B. "88 kg"
