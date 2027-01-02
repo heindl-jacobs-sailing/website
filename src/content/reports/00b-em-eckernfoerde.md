@@ -1,10 +1,10 @@
 ---
-order: 2
-dateBadge: "Jun 2026"
-dateFull: "Juni 2026"
+order: 6
+dateBadge: "Jul 2026"
+dateFull: "Juli 2026"
 title: "EM Eckernförde"
 teaser: "Starker Auftritt im Heimrevier"
-image: "/images/reports/report-7-em-eckernfoerde.jpg"
+image: "/images/reports/2026/em-ger21.jpg"
 urlSlug: "em-eckernfoerde"
 ---
 
@@ -19,3 +19,5 @@ Für Heindl und Jacobs war die EM in Eckernförde mehr als nur ein weiteres Sais
 Ein besonderer Dank gilt dem Trainer- und Betreuungsteam sowie allen Partnern, Förderern und Unterstützern, die die Teilnahme an diesem besonderen Heimspiel ermöglicht haben.
 
 *Simon Heindl & Conrad Jacobs*
+
+<small>Titelfoto: Niklas Mattes / NIMANET Marketing</small>
