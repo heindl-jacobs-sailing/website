@@ -47,6 +47,8 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 .hero-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; }
 .hero-bg img { width: 100%; height: 100%; object-fit: cover; }
 .hero-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(90deg, rgba(18,18,18,0.95) 0%, rgba(18,18,18,0.6) 50%, rgba(18,18,18,0.2) 100%); }
+/* Fotonachweis auf dem Startbild */
+.hero-credit { position: absolute; right: 16px; bottom: 12px; font-size: 0.7rem; color: rgba(255,255,255,0.7); }
 .hero-content { position: relative; z-index: 2; max-width: 700px; }
 .hero-badge { color: var(--neon-volt); font-weight: 700; letter-spacing: 2px; font-size: 0.9rem; margin-bottom: 20px; }
 .hero-content h1 { font-size: 5rem; font-weight: 900; line-height: 0.9; margin: 0 0 25px 0; }
@@ -275,6 +277,8 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 
 /* --- RESPONSIVE (Handy) --- */
 @media (max-width: 768px) {
+  .hero-bg img { object-position: right center; }
+  .hero-overlay { background: linear-gradient(180deg, rgba(18,18,18,0.1) 0%, rgba(18,18,18,0.2) 20%, rgba(18,18,18,0.75) 40%, rgba(18,18,18,0.85) 100%); }
   .hero-content h1 { font-size: 2.8rem; }
   .intro-text h2, .section-header h2, .cta-inner h2 { font-size: 2.2rem; }
   .hero-btns { flex-direction: column; width: 100%; }
