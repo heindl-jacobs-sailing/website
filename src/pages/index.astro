@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ActionClip from '../components/ActionClip.astro';
 import InteractiveBoat from '../components/InteractiveBoat.astro';
 import { getCollection } from 'astro:content';
 
@@ -155,14 +154,10 @@ const base = import.meta.env.BASE_URL;
       <h2>SO SIEHT DAS VON OBEN AUS</h2>
     </div>
     <div class="drone-clip">
-      <ActionClip
-        name="drohne"
-        poster="drohne.jpg"
-        posterSmall="drohne-handy.jpg"
-        alt="Drohnenaufnahme: GER 21 unter Gennaker, Simon Heindl und Conrad Jacobs im Trapez"
-        width={1152}
-        height={768}
-      />
+      <picture>
+        <source media="(max-width: 768px)" srcset={`${base}images/drohne-handy.jpg`} />
+        <img src={`${base}images/drohne.jpg`} alt="Drohnenaufnahme: GER 21 unter Gennaker, Simon Heindl und Conrad Jacobs im Trapez" width="1318" height="878" loading="lazy" />
+      </picture>
     </div>
   </section>
 

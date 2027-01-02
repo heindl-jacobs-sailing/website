@@ -87,16 +87,15 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 .section-header h2 { font-size: 3rem; line-height: 1.1; margin-bottom: 15px;}
 .section-header p { color: var(--text-gray); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
 
-/* Drohnenclip, bewusst ohne weitere Inhalte */
+/* Drohnenaufnahme, bewusst ohne weitere Inhalte */
 .drone-section { padding: 100px 8%; }
 .drone-section .section-header { margin-bottom: 40px; }
-/* nicht breiter als der Clip selbst, damit er scharf bleibt, und immer ganz im Fenster */
+/* nicht breiter als die Aufnahme, damit sie scharf bleibt, und immer ganz im Fenster */
 .drone-clip { width: 100%; max-width: min(1152px, 127vh); margin: 0 auto; }
-.drone-clip .action-clip { aspect-ratio: 3 / 2; }
+.drone-clip img { display: block; width: 100%; height: auto; border: 1px solid #333; border-radius: 8px; }
 @media (max-width: 768px) {
   .drone-section { padding: 70px 6%; }
   .drone-clip { max-width: none; }
-  .drone-clip .action-clip { aspect-ratio: 4 / 5; }
 }
 .crew-lead { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 40px; }
 .crew-lead .section-header { margin-bottom: 0; }
