@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import InteractiveBoat from '../components/InteractiveBoat.astro';
+import ActionClip from '../components/ActionClip.astro';
 import { getCollection } from 'astro:content';
 
 const timelineAll = (await getCollection('timeline')).sort((a, b) => a.data.order - b.data.order);
@@ -148,17 +149,20 @@ const base = import.meta.env.BASE_URL;
     </div>
   </section>
 
-  <section class="drone-section">
-    <div class="section-header center">
+  <section class="clip-section">
+    <div class="section-header">
       <span class="pre-title">GER 21 IM TRAINING</span>
-      <h2>SO SIEHT DAS VON OBEN AUS</h2>
+      <h2>SO SIEHT DAS VOM MOTORBOOT AUS</h2>
+      <p>Lanzarote, Dezember 2025</p>
     </div>
-    <div class="drone-clip">
-      <picture>
-        <source media="(max-width: 768px)" srcset={`${base}images/drohne-handy.jpg`} />
-        <img src={`${base}images/drohne.jpg`} alt="Drohnenaufnahme: GER 21 unter Gennaker, Simon Heindl und Conrad Jacobs im Trapez" width="1318" height="878" loading="lazy" />
-      </picture>
-    </div>
+    <ActionClip
+      name="motorboot"
+      poster="motorboot.jpg"
+      posterSmall="motorboot-handy.jpg"
+      alt="GER 21 unter Gennaker vor der Küste von Lanzarote, Simon Heindl und Conrad Jacobs im Trapez"
+      width={1520}
+      height={1520}
+    />
   </section>
 
   <section id="boat-section" class="boat-section">

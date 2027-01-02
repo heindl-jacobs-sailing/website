@@ -4,7 +4,7 @@
    Das Video wird erst geholt, wenn der Bereich ins Bild scrollt und die Verbindung gut genug ist.
    Es startet erst, wenn es vollständig da ist, und blendet am Ende wieder auf das Standbild zurück. */
 interface Props {
-  name: string; // Dateiname in public/videos/: `${name}.mp4` und `${name}-handy.mp4`, jeweils auch als `.av1.mp4`
+  name: string; // Dateiname in public/videos/: `${name}.mp4` und `${name}-handy.mp4`, jeweils auch als `.av1.mp4` und `.hevc.mp4`
   poster: string;
   posterSmall?: string; // eigener Ausschnitt fürs Handy
   alt: string;
@@ -107,8 +107,10 @@ const base = import.meta.env.BASE_URL;
     return mbit === null || mbit >= MIN_MBIT;
   }
 
-  // AV1 zeigt Wasser und Gischt bei kleinerer Datei sauberer. Ältere Geräte bekommen H.264.
-  const av1 = document.createElement('video').canPlayType('video/mp4; codecs="av01.0.05M.08"') === 'probably';
+  // AV1 und HEVC (Safari) zeigen Wasser und Gischt bei kleinerer Datei sauberer. Sonst H.264.
+  const can = (codec: string) =>
+    document.createElement('video').canPlayType(`video/mp4; codecs="${codec}"`) === 'probably';
+  const ext = can('av01.0.12M.08') ? '.av1.mp4' : can('hvc1.1.6.L150.90') ? '.hevc.mp4' : '.mp4';
 
   function setup(box: HTMLElement) {
     const btn = box.querySelector<HTMLButtonElement>('.clip-btn')!;
@@ -129,7 +131,7 @@ const base = import.meta.env.BASE_URL;
       try {
         const small = matchMedia('(max-width: 768px)').matches;
         const file = (small ? box.dataset.clipSmall : box.dataset.clip)!;
-        const res = await fetch(av1 ? file.replace(/\.mp4$/, '.av1.mp4') : file, { signal: ctrl.signal });
+        const res = await fetch(file.replace(/\.mp4$/, ext), { signal: ctrl.signal });
         if (!res.ok) throw new Error(`Video: ${res.status}`);
         const blob = await res.blob();
         const v = document.createElement('video');
