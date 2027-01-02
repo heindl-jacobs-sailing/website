@@ -79,6 +79,10 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 .section-header h2 { font-size: 3rem; line-height: 1.1; margin-bottom: 15px;}
 .section-header p { color: var(--text-gray); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
 
+.crew-clip { max-width: 1100px; margin: 0 auto 60px; }
+@media (max-width: 768px) {
+  .crew-clip .action-clip { aspect-ratio: 4 / 5; }
+}
 .crew-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
 .crew-card {
   display: block;
@@ -175,7 +179,7 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 .boat-section { padding: 100px 10%; background-color: var(--bg-card); border-bottom: 1px solid #333;}
 .boat-tech-layout { display: flex; gap: 40px; align-items: center; max-width: 1100px; margin: 0 auto; }
 .boat-tech-visual { flex: 1; min-width: 0; }
-.boat-tech-visual .action-clip { box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
+.boat-tech-visual img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid #333; box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
 
 .boat-tech-grid-compact {
   flex: 1;

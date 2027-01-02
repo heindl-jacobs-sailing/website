@@ -6,12 +6,13 @@
 interface Props {
   name: string; // Dateiname in public/videos/, dazu gehört immer `${name}-handy.mp4`
   poster: string;
+  posterSmall?: string; // eigener Ausschnitt fürs Handy
   alt: string;
   width: number;
   height: number;
   lazy?: boolean;
 }
-const { name, poster, alt, width, height, lazy = true } = Astro.props;
+const { name, poster, posterSmall, alt, width, height, lazy = true } = Astro.props;
 const base = import.meta.env.BASE_URL;
 ---
 
@@ -20,7 +21,10 @@ const base = import.meta.env.BASE_URL;
   data-clip={`${base}videos/${name}.mp4`}
   data-clip-small={`${base}videos/${name}-handy.mp4`}
 >
-  <img src={`${base}images/${poster}`} alt={alt} width={width} height={height} loading={lazy ? 'lazy' : 'eager'} />
+  <picture>
+    {posterSmall && <source media="(max-width: 768px)" srcset={`${base}images/${posterSmall}`} />}
+    <img src={`${base}images/${poster}`} alt={alt} width={width} height={height} loading={lazy ? 'lazy' : 'eager'} />
+  </picture>
   <button type="button" class="clip-btn" aria-label="Video abspielen" hidden>
     <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
     <svg class="icon-stop" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7z" /></svg>
