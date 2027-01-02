@@ -197,38 +197,8 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
 .tl-date.is-olympic { background-color: var(--neon-volt); color: #000; padding: 3px 10px; border-radius: 4px; display: inline-block; }
 .tl-preview-card h4 { font-size: 1.5rem; color: var(--text-white); }
 
-/* --- KOMPAKTES BOOT-GRID --- */
+/* --- BOOT --- */
 .boat-section { padding: 100px 10%; background-color: var(--bg-card); border-bottom: 1px solid #333;}
-.boat-tech-layout { display: flex; gap: 40px; align-items: center; max-width: 1100px; margin: 0 auto; }
-.boat-tech-visual { flex: 1; min-width: 0; }
-.boat-tech-visual img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid #333; box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
-
-.boat-tech-grid-compact {
-  flex: 1;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
-}
-
-.tech-card-compact {
-  background: var(--bg-dark);
-  padding: 15px;
-  border-radius: 4px;
-  border-left: 3px solid var(--neon-volt);
-  font-size: 0.85rem;
-  color: var(--text-gray);
-  display: flex;
-  align-items: center;
-}
-.tech-card-compact:last-child { grid-column: 1 / -1; }
-.tech-card-compact .t-num-small {
-  color: var(--neon-volt);
-  font-weight: 900;
-  margin-right: 12px;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 1.1rem;
-}
-.tech-card-compact strong { color: #fff; margin-right: 5px;}
 
 /* --- CTA PARTNER --- */
 .cta-partner { padding: 100px 10%; background: linear-gradient(45deg, #111 0%, #1c1c1e 100%); text-align: center; }
@@ -295,13 +265,6 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
   .crew-lead .section-header p { margin: 0 auto; }
   .hero-scroll-indicator { left: 5%; }
   .tl-preview-grid { grid-template-columns: 1fr; }
-
-  /* Boots-Layout bricht auf dem Tablet untereinander um */
-  .boat-tech-layout { flex-direction: column; align-items: center; }
-  .boat-tech-visual { width: 100%; max-width: 640px; margin-bottom: 20px; }
-
-  /* Grid für Tablet (2 Spalten) */
-  .boat-tech-grid-compact { grid-template-columns: repeat(2, 1fr); width: 100%; }
 }
 
 /* --- RESPONSIVE (Handy) --- */
@@ -335,7 +298,4 @@ h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercas
   }
   .site-nav.open { max-height: 300px; }
   .site-nav a { padding: 16px 6%; border-top: 1px solid #222; }
-
-  /* Grid für Handy (1 Spalte) */
-  .boat-tech-grid-compact { grid-template-columns: 1fr; }
 }
