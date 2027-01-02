@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL;
 ---
 
 <BaseLayout title="Kontakt">
@@ -68,6 +69,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         </label>
         <button type="submit" class="btn-main">Jetzt Kontakt aufnehmen</button>
       </form>
+
+      <img
+        class="contact-photo"
+        src={`${base}images/kontakt-gennaker.jpg`}
+        alt="Der 49er GER 21 mit Gennaker im Gegenlicht"
+        width="1120"
+        height="1400"
+        loading="lazy"
+      />
     </div>
   </section>
 </BaseLayout>
@@ -77,10 +87,22 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   .contact-grid {
     display: grid;
     grid-template-columns: 1fr 1.4fr;
-    gap: 60px;
+    grid-template-rows: auto 1fr;
+    gap: 20px 60px;
     max-width: 1100px;
     margin: 60px auto 0;
     align-items: start;
+  }
+  .contact-form { grid-column: 2; grid-row: 1 / span 2; }
+  .contact-photo {
+    display: block;
+    width: 100%;
+    height: 0;
+    min-height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 12px;
+    border: 1px solid #333;
   }
   .contact-info p { color: var(--text-gray); margin-bottom: 30px; }
   .contact-detail { margin-bottom: 24px; }
@@ -112,6 +134,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   .contact-form button { margin-top: 10px; border: none; }
 
   @media (max-width: 1024px) {
-    .contact-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 40px; }
+    .contact-form { grid-column: auto; grid-row: auto; }
+    .contact-form input, .contact-form select, .contact-form textarea { width: 100%; }
+    .contact-photo { height: auto; min-height: 0; max-width: 600px; margin: 0 auto; }
   }
 </style>
