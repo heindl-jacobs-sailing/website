@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 8
 dateBadge: "Jan 2026"
 dateFull: "Januar 2026"
 title: "Lanzarote International Regatta"

@@ -1,7 +1,7 @@
 ---
-order: 3
-dateBadge: "Apr 2026"
-dateFull: "April 2026"
+order: 7
+dateBadge: "Mär 2026"
+dateFull: "März 2026"
 title: "MSC Regatta"
 teaser: "Worldcup Vorbereitung"
 image: "/images/reports/report-1-msc-mallorca.jpg"
