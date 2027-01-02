@@ -8,15 +8,17 @@ image: "/images/reports/2026/em-ger21.jpg"
 urlSlug: "em-eckernfoerde"
 ---
 
-Bei der Europameisterschaft direkt vor der eigenen Haustür in Eckernförde haben Simon Heindl und Conrad Jacobs ein starkes Ausrufezeichen im internationalen Seniorenfeld gesetzt. In einem hochkarätig besetzten Teilnehmerfeld segelte das deutsche Duo auf den 14. Platz in der offenen Gesamtwertung und sicherte sich dabei zusätzlich den 10. Platz in der Europa-Wertung.
+Eine Europameisterschaft direkt vor der eigenen Haustür: In Eckernförde sind wir bei den Senioren unter 93 Booten auf Platz 14 der offenen Wertung gesegelt. In der Europa-Wertung wurden wir Zehnte.
 
-Das Heimrevier auf der Ostsee bot dem Team dabei besondere Rahmenbedingungen: Vertraute Windverhältnisse und die Unterstützung von Familie, Freunden und Partnern vor Ort sorgten für eine besondere Atmosphäre. Gleichzeitig stellte das international besetzte Feld hohe Ansprüche an Taktik, Bootshandling und läuferische Konstanz über die gesamte Regattaserie hinweg.
+Die Ostsee ist unser Heimrevier. Wir kennen die Bedingungen, und Familie, Freunde und Partner waren vor Ort. Das hat die Woche für uns besonders gemacht.
 
-Der 10. Platz in der Europa-Wertung ist für Heindl und Jacobs ein wichtiges Signal im direkten Vergleich mit der europäischen Konkurrenz und bestätigt die positive Entwicklung des Teams im Seniorenbereich. Die Platzierung in der offenen Gesamtwertung, in der auch zahlreiche außereuropäische Topcrews an den Start gingen, zeigt zudem, dass sich das Duo auch international zunehmend im vorderen Mittelfeld der Weltspitze bewegt.
+Los ging es mit richtig viel Wind, in den letzten Tagen wurde es dann leicht. Es war also fast alles dabei. Genau da konnten wir zum ersten Mal richtig zeigen, woran wir das ganze halbe Jahr davor gearbeitet hatten, und sind vorne um die Top 10 mitgesegelt.
 
-Für Heindl und Jacobs war die EM in Eckernförde mehr als nur ein weiteres Saisonevent: Sie diente als wichtige Standortbestimmung mit Blick auf die kommenden internationalen Höhepunkte und lieferte wertvolle Erkenntnisse für die weitere technische und taktische Entwicklung des Teams.
+Platz zehn in Europa ist für uns ein wichtiges Zeichen im direkten Vergleich mit der Konkurrenz. Und auch in der offenen Wertung, in der viele starke Teams von außerhalb Europas dabei waren, sind wir ein gutes Stück nach vorne gekommen.
 
-Ein besonderer Dank gilt dem Trainer- und Betreuungsteam sowie allen Partnern, Förderern und Unterstützern, die die Teilnahme an diesem besonderen Heimspiel ermöglicht haben.
+Die EM hat uns gezeigt, wo wir stehen, und uns viel für die nächsten Schritte mitgegeben, technisch wie taktisch.
+
+Danke an unseren Trainer Max, an alle, die uns vor Ort angefeuert haben, und an unsere Partner, Förderer und Unterstützer!
 
 *Simon Heindl & Conrad Jacobs*
 
