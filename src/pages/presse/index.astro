@@ -5,12 +5,19 @@ import { getCollection } from 'astro:content';
 const items = (await getCollection('press')).sort((a, b) => a.data.order - b.data.order);
 const base = import.meta.env.BASE_URL;
 
+// Nur Fotos, die an die Presse weitergegeben werden dürfen: Felix Diemer (DSV) und eigene Aufnahmen.
+// Fotos der 49er-Klasse oder von Sailing Energy gehören nicht hierher.
+const diemer = 'Foto: Felix Diemer / Deutscher Segler-Verband';
+const eigen = 'Foto: Heindl/Jacobs Sailing';
 const downloads = [
-  { file: 'logo-full.png', label: 'Team-Logo', hint: 'PNG, transparent' },
-  { file: 'team/simon-heindl.jpg', label: 'Simon Heindl', hint: 'Porträtfoto, JPG' },
-  { file: 'team/conrad-jacobs.jpg', label: 'Conrad Jacobs', hint: 'Porträtfoto, JPG' },
-  { file: 'skiff.jpg', label: 'Team-Actionfoto', hint: 'JPG, Segelaktion' },
-  { file: 'boat.jpg', label: 'Boot-Detailfoto', hint: 'JPG' },
+  { file: 'team-foto-felix-diemer-dsv.jpg', label: 'Simon Heindl und Conrad Jacobs', credit: diemer, pos: 'center 5%' },
+  { file: 'simon-heindl-foto-felix-diemer-dsv.jpg', label: 'Simon Heindl, Steuermann', credit: diemer, pos: 'center top' },
+  { file: 'conrad-jacobs-foto-felix-diemer-dsv.jpg', label: 'Conrad Jacobs, Vorschoter', credit: diemer, pos: 'center top' },
+  { file: 'trapez-foto-felix-diemer-dsv.jpg', label: 'Im Trapez', credit: diemer, pos: 'right center' },
+  { file: 'gennaker-foto-felix-diemer-dsv.jpg', label: 'Unter Gennaker', credit: diemer, pos: 'right center' },
+  { file: 'ger21-foto-heindl-jacobs-sailing.jpg', label: 'GER 21 auf See', credit: eigen, pos: 'center 55%' },
+  { file: 'training-foto-heindl-jacobs-sailing.jpg', label: 'Crew im Training', credit: eigen, pos: '60% center' },
+  { file: 'trapez-training-foto-heindl-jacobs-sailing.jpg', label: 'Im Trapez beim Training', credit: eigen, pos: '20% center' },
 ];
 ---
 
@@ -42,21 +49,30 @@ const downloads = [
     <div class="press-kit">
       <div class="section-header center">
         <span class="pre-title">FÜR REDAKTIONEN</span>
-        <h2>Download-Material</h2>
-        <p>Logo und Fotos zur freien Verwendung in redaktioneller Berichterstattung — bitte mit Bildnachweis „Heindl/Jacobs Sailing".</p>
+        <h2>Pressefotos</h2>
+        <p>
+          Diese Fotos stehen Redaktionen für die Berichterstattung über uns kostenlos zur Verfügung. Bitte
+          immer den Bildnachweis angeben, der unter dem Foto steht. Werbung und andere kommerzielle Nutzung
+          sind nicht erlaubt.
+        </p>
       </div>
 
       <div class="press-kit-grid">
         {downloads.map((d) => (
-          <a class="press-kit-item" href={`${base}images/${d.file}`} download>
-            <img src={`${base}images/${d.file}`} alt={d.label} loading="lazy" />
+          <a class="press-kit-item" href={`${base}images/presse/${d.file}`} download>
+            <img src={`${base}images/presse/vorschau/${d.file}`} alt={d.label} style={`object-position: ${d.pos}`} loading="lazy" />
             <div class="press-kit-info">
               <span class="press-kit-label">{d.label}</span>
-              <span class="press-kit-hint">{d.hint}</span>
+              <span class="press-kit-hint">{d.credit}</span>
             </div>
             <span class="press-kit-download">⬇ Download</span>
           </a>
         ))}
+      </div>
+
+      <div class="press-kit-more">
+        <a class="btn-outline" href={`${base}images/logo-full.png`} download>Team-Logo herunterladen</a>
+        <p>Sie brauchen ein anderes Motiv oder ein Interview? <a class="text-link" href={`${base}kontakt/`}>Schreiben Sie uns</a></p>
       </div>
     </div>
   </section>
@@ -118,7 +134,7 @@ const downloads = [
 
   .press-kit-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 20px;
     margin-top: 50px;
   }
@@ -138,7 +154,7 @@ const downloads = [
 
   .press-kit-item img {
     width: 100%;
-    height: 140px;
+    height: 250px;
     object-fit: cover;
     display: block;
   }
@@ -153,13 +169,17 @@ const downloads = [
   .press-kit-hint { color: var(--text-gray); font-size: 0.8rem; }
 
   .press-kit-download {
-    margin: 10px 16px 16px;
+    margin: auto 16px 16px;
+    padding-top: 10px;
     font-weight: 800;
     font-size: 0.8rem;
     color: var(--neon-volt);
     text-transform: uppercase;
     font-family: 'Montserrat', sans-serif;
   }
+
+  .press-kit-more { margin-top: 50px; text-align: center; color: var(--text-gray); }
+  .press-kit-more p { margin-top: 24px; }
 
   @media (max-width: 1024px) {
     .press-kit-grid { grid-template-columns: repeat(2, 1fr); }
