@@ -19,6 +19,16 @@ Bronze bei der Junioren-WM, Silber bei der Junioren-EM und Platz 14 bei der Euro
 
 **Mai: WM in Quiberon.** Vor der französischen Atlantikküste segelten Heindl und Jacobs unter 82 Teams auf Platz 24. Es war eine turbulente Woche in einem sehr starken Feld, aus der sie viel Erfahrung mitgenommen haben.
 
+<figure>
+  <img src="/images/reports/2026/quiberon-ger21.jpg" alt="GER 21 bei der Weltmeisterschaft vor Quiberon" loading="lazy" />
+  <figcaption>GER 21 bei der WM vor Quiberon. Foto: © Sailing Energy / 49er and Nacra Class</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/reports/2026/quiberon-manoever.jpg" alt="Heindl und Jacobs im Manöver bei der WM vor Quiberon" loading="lazy" />
+  <figcaption>Volle Konzentration im Manöver. Foto: © Sailing Energy / 49er and Nacra Class</figcaption>
+</figure>
+
 **Juni: Bootstaufe.** Ein besonderer Moment an Land: Am 19. Juni, kurz vor der Kieler Woche, wurde Bootstaufe gefeiert.
 
 <figure>
