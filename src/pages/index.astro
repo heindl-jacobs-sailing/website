@@ -84,10 +84,6 @@ const base = import.meta.env.BASE_URL;
       <h2>SYNERGIE AUF<br />DEM WASSER</h2>
       <p>Segeln im 49er ist wie Schach bei 40 km/h auf einer instabilen Plattform.</p>
     </div>
-    <picture class="crew-photo">
-      <source media="(max-width: 768px)" srcset={`${base}images/crew-an-bord-handy.jpg`} />
-      <img src={`${base}images/crew-an-bord.jpg`} alt="Simon Heindl und Conrad Jacobs unter dem Großbaum ihres 49er" width="1600" height="900" loading="lazy" />
-    </picture>
     <div class="crew-grid">
       {team.map((member) => (
         <button
