@@ -3,23 +3,21 @@ order: 10
 dateBadge: "Mär 2025"
 dateFull: "März 2025"
 title: "Mallorca Worldcup 2025"
-teaser: "Erfolg im Senioren Feld"
+teaser: "Goldfleet bei den Senioren"
 image: "/images/reports/report-4-mallorca-worldcup.jpg"
 urlSlug: "mallorca-worldcup-2025"
 ---
 
-Beim 49er World Cup 2025 in Palma de Mallorca haben Simon Heindl und Conrad Jacobs ein weiteres starkes Ausrufezeichen auf internationalem Niveau gesetzt. In einem hochklassig besetzten Teilnehmerfeld segelte das deutsche Duo auf den 21. Gesamtrang und qualifizierte sich damit für die Goldfleet – ein wichtiges Signal im direkten Vergleich mit der Weltspitze.
+Beim World Cup 2025 vor Palma de Mallorca sind wir auf Platz 21 gesegelt und haben uns für die Goldfleet qualifiziert. Im Vergleich mit der Weltspitze ist das für uns ein starkes Zeichen.
 
-Die traditionsreiche Regatta vor Palma gilt als einer der bedeutendsten internationalen Gradmesser im olympischen Segelsport und bot für Heindl und Jacobs eine wertvolle Standortbestimmung zum frühen Zeitpunkt der Saison. Über die gesamte Serie hinweg präsentierten sich die beiden in einem starken Feld konkurrenzfähig und konnten sich konstant im vorderen Leistungsbereich behaupten.
+Die Regatta vor Palma gehört zu den wichtigsten im olympischen Segeln. So früh in der Saison war sie für uns eine gute Gelegenheit, um zu sehen, wo wir stehen. Über die ganze Serie konnten wir in einem starken Feld mithalten.
 
-Besonders der Einzug in die Goldfleet unterstreicht die positive Entwicklung der jungen 49er-Crew. In einem Feld mit zahlreichen etablierten Nationenteams und erfahrenen Olympia-Kampagnen zeigte das deutsche Team, dass es zunehmend Anschluss an das internationale Spitzenniveau findet. Der 21. Platz ist deshalb nicht nur ein solides Resultat, sondern vor allem ein sportlich wertvoller Zwischenschritt auf dem weiteren Entwicklungsweg.
+Besonders gefreut hat uns der Einzug in die Goldfleet. Dort segeln viele etablierte Nationalteams und erfahrene Olympia-Kampagnen, und wir merken, dass wir näher herankommen. Die Goldfleet zeigt uns, dass wir auf dem richtigen Weg sind.
 
-Für Heindl und Jacobs stand in Palma nicht allein das Endergebnis im Mittelpunkt, sondern auch die Möglichkeit, unter Wettkampfbedingungen wichtige Erkenntnisse zu sammeln. Die Regatta lieferte wertvolle Hinweise darauf, in welchen Bereichen das Team bereits auf einem sehr guten Niveau segelt und wo in den kommenden Trainingsphasen noch gezielt angesetzt werden kann.
+Mindestens genauso wichtig war für uns, was wir gelernt haben. Wir haben gesehen, wo wir schon auf einem sehr guten Niveau segeln und wo wir im Training noch ansetzen müssen.
 
-„Die Goldfleet-Qualifikation zeigt uns, dass wir auf dem richtigen Weg sind", lässt sich das Ergebnis einordnen. Gerade bei einem Event dieser Qualität seien die gesammelten Erfahrungen im direkten Duell mit der internationalen Konkurrenz besonders wichtig für die nächsten Entwicklungsschritte.
+Mit diesem Ergebnis und einer Portion Selbstvertrauen gehen wir in die nächsten Regatten.
 
-Ein besonderer Dank gilt dem Trainer- und Betreuungsteam sowie allen Partnern, Förderern und Unterstützern, die die Teilnahme an der Regatta und die kontinuierliche sportliche Entwicklung ermöglichen. Die Ergebnisse aus Mallorca sollen nun gezielt in die weitere Saisonplanung einfließen.
-
-Mit Blick auf die kommenden internationalen Regatten nehmen Heindl und Jacobs aus Palma nicht nur ein starkes Resultat, sondern auch zusätzliches Selbstvertrauen mit. Der World Cup auf Mallorca war damit ein weiterer wichtiger Schritt auf ihrem Weg in der olympischen 49er-Klasse.
+Danke an unser Trainer- und Betreuungsteam und an alle Partner, Förderer und Unterstützer!
 
 *Simon Heindl & Conrad Jacobs*
