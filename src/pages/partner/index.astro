@@ -16,36 +16,43 @@ const base = import.meta.env.BASE_URL;
     <div class="budget-box">
       <h3>DER PREIS FÜR OLYMPISCHES GOLD</h3>
       <p>
-        Um im 49er an der Weltspitze zu segeln, bedarf es mehr als nur Talent. Es erfordert
-        kompromisslose Materialentwicklung, weltweite Logistik und exzellentes Coaching. Die Kosten
-        für eine olympische Saison belaufen sich auf ca. <strong>197.000 €</strong>.
+        Um im 49er an der Weltspitze zu segeln, bedarf es mehr als nur Talent: Material auf dem
+        neuesten Stand, Reisen zu den wichtigsten Regatten und gutes Coaching.
       </p>
       <p>
-        Als Kaderathleten werden wir stark vom Deutschen Segler-Verband (DSV) unterstützt, der die
-        Basis-Struktur (85.000 €) deckt. Doch um den entscheidenden Technologie- und
-        Material-Vorteil zu haben, müssen wir jährlich den High-Performance-Anteil von
-        <strong>112.000 €</strong> eigenständig finanzieren.
+        Solange wir im Kader sind, auch 2027, stellt uns der Verband einen Trainer für einen Teil
+        des Jahres sowie Fahrzeug und Trailer und zahlt Reisekosten für eine begrenzte Zahl an
+        Tagen. Alles darüber hinaus finanzieren wir selbst.
       </p>
 
-      <div class="budget-bar">
-        <div class="budget-bar-dsv">DSV / VERBAND (85.000 €)</div>
-        <div class="budget-bar-need">UNSER INVESTITIONSBEDARF (112.000 €)</div>
+      <div class="budget-compare">
+        <div class="budget-row">
+          <p class="budget-amount">rund 50.000&nbsp;€</p>
+          <p class="budget-label">Unser Eigenanteil pro Jahr <strong>mit</strong> Verbandsförderung (aktueller Stand)</p>
+          <div class="budget-track"><div class="budget-fill need"></div></div>
+        </div>
+        <div class="budget-row without">
+          <p class="budget-amount">mindestens rund 120.000&nbsp;€</p>
+          <p class="budget-label">Unser Eigenanteil pro Jahr <strong>ohne</strong> Verbandsförderung</p>
+          <div class="budget-track"><div class="budget-fill"></div></div>
+        </div>
       </div>
 
+      <h4>Wofür wir die 50.000 € brauchen</h4>
+      <ul class="budget-items">
+        <li><span>Neues Boot für EM und WM</span><span>ab 24.500 €</span></li>
+        <li><span>Zwei komplette Segelsätze</span><span>15.000 €</span></li>
+        <li><span>Mast und Rigg</span><span>7.400 €</span></li>
+        <li><span>Reise- und Trainertage, Ersatzteile</span><span>3.600 €</span></li>
+        <li class="total"><span>Gesamt pro Jahr</span><span>rund 50.000 €</span></li>
+      </ul>
+
       <details class="budget-details">
-        <summary>Details +</summary>
-        <p><strong>Gesamte Saisonkosten: 197.000 €</strong></p>
-        <h4>Aufschlüsselung Eigenanteil (112.000 €):</h4>
-        <ul>
-          <li>Neues Boot (Rumpf &amp; Fittings) — 30.000 €</li>
-          <li>Segel-Kontingent — 28.000 €</li>
-          <li>Trainerkosten (Differenz) — 20.000 €</li>
-          <li>Masten — 14.000 €</li>
-          <li>Ersatzmaterial &amp; Verschleiß — 10.000 €</li>
-          <li>Reisekosten &amp; Meldegelder — 10.000 €</li>
-        </ul>
-        <h4>Was Ihr Investment bewegt:</h4>
-        <p><strong>27.750 € — Ein neuer 49er Rumpf</strong></p>
+        <summary>Was Boot, Segel und Mast im Einzelnen kosten</summary>
+        <p>
+          <strong>24.500 bis 27.750 € — Ein neues 49er-Boot</strong><br />
+          Der Preis hängt vom Ausstattungspaket ab. Mit voller Ausstattung sind es 27.750 €:
+        </p>
         <ul>
           <li>Rumpf inkl. Wings — 23.750 €</li>
           <li>Schwert — 1.200 €</li>
@@ -80,7 +87,7 @@ const base = import.meta.env.BASE_URL;
       <div class="tier-card">
         <span class="pre-title">STUFE 1</span>
         <h3>AUSRÜSTUNG</h3>
-        <p class="tier-price">500–1.000 €</p>
+        <p class="tier-price">500–1.000&nbsp;€</p>
         <p>z. B. Trapeze und Falle oder ein Ruder</p>
         <ul class="tier-list">
           <li>✔ Ihr Name auf unserer Website und in den News</li>
@@ -92,7 +99,7 @@ const base = import.meta.env.BASE_URL;
       <div class="tier-card">
         <span class="pre-title">STUFE 2</span>
         <h3>EIN SEGEL</h3>
-        <p class="tier-price">1.500–3.400 €</p>
+        <p class="tier-price">1.500–3.400&nbsp;€</p>
         <p>Fock, Gennaker oder Großsegel</p>
         <ul class="tier-list">
           <li>✔ Alles aus Stufe 1</li>
@@ -105,7 +112,7 @@ const base = import.meta.env.BASE_URL;
       <div class="tier-card">
         <span class="pre-title">STUFE 3</span>
         <h3>SEGELSATZ ODER MAST</h3>
-        <p class="tier-price">ab 7.400 €</p>
+        <p class="tier-price">ab 7.400&nbsp;€</p>
         <p>Ein kompletter Satz oder ein Carbon-Mast</p>
         <ul class="tier-list">
           <li>✔ Ihr Logo auf dem Großsegel oder Rumpf</li>
@@ -118,7 +125,7 @@ const base = import.meta.env.BASE_URL;
       <div class="tier-card highlight-card">
         <span class="pre-title">STUFE 4</span>
         <h3>DAS BOOT</h3>
-        <p class="tier-price">ab 24.000 €</p>
+        <p class="tier-price">ab 24.500&nbsp;€</p>
         <p>Neuer Rumpf mit Wings für EM und WM</p>
         <ul class="tier-list">
           <li>✔ Ihr Logo auf Gennaker und Großsegel</li>
@@ -167,29 +174,33 @@ const base = import.meta.env.BASE_URL;
   .budget-box h3 { font-size: 1.6rem; margin-bottom: 20px; }
   .budget-box p { color: var(--text-gray); margin-bottom: 16px; }
   .budget-box strong { color: var(--text-white); }
-  .budget-bar {
+  .budget-box h4 { font-size: 1.1rem; margin: 32px 0 12px; }
+  .budget-compare { display: grid; gap: 24px; margin: 32px 0; }
+  .budget-box .budget-amount {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 2rem;
+    line-height: 1.15;
+    color: var(--neon-volt);
+    margin-bottom: 4px;
+  }
+  .budget-box .without .budget-amount { font-size: 1.4rem; color: var(--text-white); }
+  .budget-box .budget-label { margin-bottom: 10px; }
+  .budget-track { height: 14px; }
+  .budget-fill { height: 100%; border-radius: 4px; background: #555; }
+  .budget-fill.need { width: calc(100% * 50 / 120); background: var(--neon-volt); }
+  .budget-items { list-style: none; padding: 0; margin: 0 0 24px; color: var(--text-gray); }
+  .budget-items li {
     display: flex;
-    border-radius: 6px;
-    overflow: hidden;
-    margin: 24px 0;
-    font-size: 0.8rem;
-    font-weight: 700;
-    text-transform: uppercase;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid #333;
   }
-  .budget-bar-dsv {
-    flex: 85;
-    background: #333;
-    color: var(--text-gray);
-    padding: 12px 10px;
-  }
-  .budget-bar-need {
-    flex: 112;
-    background: var(--neon-volt);
-    color: #121212;
-    padding: 12px 10px;
-  }
+  .budget-items li span:last-child { white-space: nowrap; color: var(--text-white); }
+  .budget-items .total { border-bottom: none; font-weight: 700; color: var(--text-white); }
+  .budget-items .total span:last-child { color: var(--neon-volt); }
   .budget-details summary { cursor: pointer; color: var(--neon-volt); font-weight: 700; margin-top: 10px; }
-  .budget-details h4 { font-size: 1rem; margin: 20px 0 10px; color: var(--text-white); }
   .budget-details ul { color: var(--text-gray); padding-left: 20px; }
   .budget-details li { margin-bottom: 6px; }
 
@@ -236,5 +247,6 @@ const base = import.meta.env.BASE_URL;
   }
   @media (max-width: 640px) {
     .tier-grid { grid-template-columns: 1fr; }
+    .budget-box { padding: 28px 20px; }
   }
 </style>
