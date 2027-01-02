@@ -20,7 +20,7 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
 ---
 
 <div class="iboat" data-iboat>
-  <p class="iboat-hint"><span class="for-mouse">Fahr über das Boot oder klick auf einen Punkt.</span><span class="for-touch">Tipp auf einen Punkt.</span></p>
+  <p class="iboat-hint"><span class="for-mouse">Einfach über das Boot fahren oder einen Punkt anklicken.</span><span class="for-touch">Einfach auf einen Punkt tippen.</span></p>
   <div class="iboat-stage">
     <svg class="iboat-svg" viewBox={`${vb.x} ${vb.y} ${vb.w} ${vb.h}`} aria-hidden="true" focusable="false">
       <defs>
@@ -203,7 +203,7 @@ const pct = (v: number, total: number) => `${((v / total) * 100).toFixed(2)}%`;
   <div class="iboat-panel">
     <button type="button" data-step="-1" aria-label="Vorheriger Punkt">‹</button>
     <div class="p-body" aria-live="polite">
-      <p class="p-start">Was steckt in unserem 49er? Tipp auf einen Punkt am Boot oder blätter mit den Pfeilen durch.</p>
+      <p class="p-start">Was steckt in unserem 49er? Punkt am Boot antippen oder mit den Pfeilen blättern.</p>
       {parts.map((p) => (
         <div data-info={p.id} hidden>
           <span class="l-name">{p.name}</span><span class="l-value">{p.value}</span><span class="p-text">{p.text}</span>
